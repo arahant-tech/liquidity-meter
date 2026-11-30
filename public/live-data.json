@@ -66,8 +66,8 @@
     "크립토 유통량은 DefiLlama 대리 관측, 파생상품은 OKX 단일 계약입니다. 공급자 캐시 시각과 시장 전체 대표성에는 한계가 있습니다.",
     "라이브 자료는 연구 표본과 분리합니다. 과거 컷오프·봉인 홀드아웃을 소급 갱신하지 않습니다."
   ],
-  "generated_at": "2026-11-30T16:17:14.665500Z",
-  "github_run_url": "https://github.com/arahant-tech/liquidity-meter/actions/runs/46459863577",
+  "generated_at": "2026-11-30T23:28:47.392285Z",
+  "github_run_url": "https://github.com/arahant-tech/liquidity-meter/actions/runs/46536806969",
   "missing_coverage": [
     "2층 분포: EURUSD·USDJPY 3개월 통화 베이시스의 무료 지속 공급원 미확보. HQLA는 ECB 감독대상 은행 범위이며 세계 전체가 아님",
     "3층 전환 연산자: 딜러 포지션·레포와 FINRA는 관측 자료. SLR은 JPM 1개사 비율이며 전체 여유한도 미측정. 패시브 비중은 ICI 접근 상태 확인 필요; A_t 미추정",
@@ -215,7 +215,7 @@
       "filed_date": null,
       "frequency": "Daily",
       "fund_universe": null,
-      "known_by": "2026-11-27T19:12:48.629323Z",
+      "known_by": "2026-11-30T23:28:01.902961Z",
       "label": "Overnight reverse repurchase agreements; native billions retained",
       "layer": 1,
       "measurement_kind": null,
@@ -225,7 +225,7 @@
       "native_series_id": null,
       "not_additive_with": null,
       "notes": [],
-      "observation_date": "2026-11-27",
+      "observation_date": "2026-11-30",
       "observed_at": null,
       "original_release_at": null,
       "period_end": null,
@@ -233,7 +233,7 @@
       "provider": "fred",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "3c4c2a0cb5a98d4e4ea4b4b9d1850af511dfd7256b0007a2827755c5ad7be4d2",
+      "raw_sha256": "ee5b5030d60fb14234360c5bd17790dc185a4a42b02ce8ef3433317e57ca90c9",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -254,7 +254,7 @@
       "track": "equity",
       "unit": "Billions of US Dollars",
       "universe": null,
-      "value": "0.35"
+      "value": "0.242"
     },
     {
       "accession": null,
@@ -380,7 +380,7 @@
       "filed_date": null,
       "frequency": "Daily, 7-Day",
       "fund_universe": null,
-      "known_by": "2026-11-30T09:55:38.453379Z",
+      "known_by": "2026-11-30T23:28:04.384287Z",
       "label": "Interest on reserve balances",
       "layer": 1,
       "measurement_kind": null,
@@ -398,7 +398,7 @@
       "provider": "fred",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "273f682bfeef1dff33cff525b9c4dac920499a2bcad2ff5be4f7360cdbb89de8",
+      "raw_sha256": "a104e5b2331066a74daa3bbfb6adc323495bd597ce282aa713713929748f1cbf",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -985,7 +985,7 @@
       "filed_date": null,
       "frequency": null,
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:22.147404Z",
+      "known_by": "2026-11-30T23:28:04.384287Z",
       "label": "SOFR − IORB · 동일 관측일",
       "layer": 1,
       "measurement_kind": null,
@@ -1850,7 +1850,7 @@
       "filed_date": null,
       "frequency": "current_snapshot",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.545621Z",
+      "known_by": "2026-11-30T23:28:27.770175Z",
       "label": "CRYPTO_USDT_CIRCULATING",
       "layer": 5,
       "measurement_kind": null,
@@ -1871,7 +1871,7 @@
       "provider": "crypto",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "b7dab3f047f0e0ab37b92e5b71226c444d1eb44799ba6487fbd983fb62aa282b",
+      "raw_sha256": "ef60813c73f44713f823657f2b99879d5e36e59c67c5a9c1404969e9131b1e20",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -1892,7 +1892,7 @@
       "track": "crypto",
       "unit": "USDT tokens",
       "universe": null,
-      "value": 173462087599.55984
+      "value": 173458614244.61688
     },
     {
       "accession": null,
@@ -1908,7 +1908,7 @@
       "filed_date": null,
       "frequency": "current_snapshot",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.545621Z",
+      "known_by": "2026-11-30T23:28:27.770175Z",
       "label": "CRYPTO_USDC_CIRCULATING",
       "layer": 5,
       "measurement_kind": null,
@@ -1929,7 +1929,7 @@
       "provider": "crypto",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "b7dab3f047f0e0ab37b92e5b71226c444d1eb44799ba6487fbd983fb62aa282b",
+      "raw_sha256": "ef60813c73f44713f823657f2b99879d5e36e59c67c5a9c1404969e9131b1e20",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -1950,7 +1950,7 @@
       "track": "crypto",
       "unit": "USDC tokens",
       "universe": null,
-      "value": 69181248883.01529
+      "value": 69060403215.68407
     },
     {
       "accession": null,
@@ -1958,8 +1958,8 @@
       "aggregation_allowed": null,
       "block": null,
       "components": {
-        "USDC": 69181248883.01529,
-        "USDT": 173462087599.55984
+        "USDC": 69060403215.68407,
+        "USDT": 173458614244.61688
       },
       "covered_funds": null,
       "discovery_mode": null,
@@ -1969,7 +1969,7 @@
       "filed_date": null,
       "frequency": "current_snapshot",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.545621Z",
+      "known_by": "2026-11-30T23:28:27.770175Z",
       "label": "CRYPTO_USDT_USDC_CIRCULATING",
       "layer": 5,
       "measurement_kind": null,
@@ -1990,7 +1990,7 @@
       "provider": "crypto",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "b7dab3f047f0e0ab37b92e5b71226c444d1eb44799ba6487fbd983fb62aa282b",
+      "raw_sha256": "ef60813c73f44713f823657f2b99879d5e36e59c67c5a9c1404969e9131b1e20",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -2011,7 +2011,7 @@
       "track": "crypto",
       "unit": "USDT+USDC native token units at nominal par",
       "universe": null,
-      "value": 242643336482.57513
+      "value": 242519017460.30096
     },
     {
       "accession": null,
@@ -2027,7 +2027,7 @@
       "filed_date": null,
       "frequency": "latest_settled_funding",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.704459Z",
+      "known_by": "2026-11-30T23:28:27.996156Z",
       "label": "CRYPTO_OKX_BTC_USDT_SWAP_REALIZED_FUNDING",
       "layer": 5,
       "measurement_kind": null,
@@ -2084,7 +2084,7 @@
       "filed_date": null,
       "frequency": "current_snapshot",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.852119Z",
+      "known_by": "2026-11-30T23:28:28.215644Z",
       "label": "CRYPTO_OKX_BTC_USDT_SWAP_OI_CONTRACTS",
       "layer": 5,
       "measurement_kind": null,
@@ -2097,14 +2097,14 @@
         "단일 공급자·계약; 주식과 별도 트랙"
       ],
       "observation_date": "2026-11-30",
-      "observed_at": "2026-11-30T16:16:52.799000Z",
+      "observed_at": "2026-11-30T23:28:28.122000Z",
       "original_release_at": null,
       "period_end": null,
       "period_start": null,
       "provider": "crypto",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "1f14d723772a0b74ad6ae1c487a8fbefc332b77b80d31274ffcfb8b25c79a593",
+      "raw_sha256": "00f1a78a4580b9d0462fda6ea0d4c3a5ca39f0b0ae1bec106f434b1a0c35bbe2",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -2115,7 +2115,7 @@
       "source_page": null,
       "source_publisher": null,
       "source_quality": "official_exchange_reported",
-      "source_reported_at": "2026-11-30T16:16:52.799000Z",
+      "source_reported_at": "2026-11-30T23:28:28.122000Z",
       "source_series_id": null,
       "source_status": null,
       "source_universe": null,
@@ -2125,7 +2125,7 @@
       "track": "crypto",
       "unit": "contracts",
       "universe": null,
-      "value": 3295942.160000013
+      "value": 3377929.5700000147
     },
     {
       "accession": null,
@@ -2141,7 +2141,7 @@
       "filed_date": null,
       "frequency": "current_snapshot",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.852119Z",
+      "known_by": "2026-11-30T23:28:28.215644Z",
       "label": "CRYPTO_OKX_BTC_USDT_SWAP_OI_BTC",
       "layer": 5,
       "measurement_kind": null,
@@ -2154,14 +2154,14 @@
         "단일 공급자·계약; 주식과 별도 트랙"
       ],
       "observation_date": "2026-11-30",
-      "observed_at": "2026-11-30T16:16:52.799000Z",
+      "observed_at": "2026-11-30T23:28:28.122000Z",
       "original_release_at": null,
       "period_end": null,
       "period_start": null,
       "provider": "crypto",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "1f14d723772a0b74ad6ae1c487a8fbefc332b77b80d31274ffcfb8b25c79a593",
+      "raw_sha256": "00f1a78a4580b9d0462fda6ea0d4c3a5ca39f0b0ae1bec106f434b1a0c35bbe2",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -2172,7 +2172,7 @@
       "source_page": null,
       "source_publisher": null,
       "source_quality": "official_exchange_reported",
-      "source_reported_at": "2026-11-30T16:16:52.799000Z",
+      "source_reported_at": "2026-11-30T23:28:28.122000Z",
       "source_series_id": null,
       "source_status": null,
       "source_universe": null,
@@ -2182,7 +2182,7 @@
       "track": "crypto",
       "unit": "BTC",
       "universe": null,
-      "value": 32959.42160000013
+      "value": 33779.29570000015
     },
     {
       "accession": null,
@@ -2198,7 +2198,7 @@
       "filed_date": null,
       "frequency": "current_snapshot",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.852119Z",
+      "known_by": "2026-11-30T23:28:28.215644Z",
       "label": "CRYPTO_OKX_BTC_USDT_SWAP_OI_USD_NOTIONAL",
       "layer": 5,
       "measurement_kind": null,
@@ -2211,14 +2211,14 @@
         "단일 공급자·계약; 주식과 별도 트랙"
       ],
       "observation_date": "2026-11-30",
-      "observed_at": "2026-11-30T16:16:52.799000Z",
+      "observed_at": "2026-11-30T23:28:28.122000Z",
       "original_release_at": null,
       "period_end": null,
       "period_start": null,
       "provider": "crypto",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "1f14d723772a0b74ad6ae1c487a8fbefc332b77b80d31274ffcfb8b25c79a593",
+      "raw_sha256": "00f1a78a4580b9d0462fda6ea0d4c3a5ca39f0b0ae1bec106f434b1a0c35bbe2",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -2229,7 +2229,7 @@
       "source_page": null,
       "source_publisher": null,
       "source_quality": "official_exchange_reported",
-      "source_reported_at": "2026-11-30T16:16:52.799000Z",
+      "source_reported_at": "2026-11-30T23:28:28.122000Z",
       "source_series_id": null,
       "source_status": null,
       "source_universe": null,
@@ -2239,7 +2239,7 @@
       "track": "crypto",
       "unit": "USD notional",
       "universe": null,
-      "value": 1946672430.134328
+      "value": 2013587194.6065788
     },
     {
       "accession": null,
@@ -2251,11 +2251,11 @@
       "discovery_mode": null,
       "discovery_status": null,
       "duration_months": null,
-      "elapsed_capture_seconds": 22852.310305,
+      "elapsed_capture_seconds": 25895.224554,
       "filed_date": null,
       "frequency": "current_snapshot",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.545621Z",
+      "known_by": "2026-11-30T23:28:27.770175Z",
       "label": "CRYPTO_USDT_NET_ISSUANCE_PROXY",
       "layer": 5,
       "measurement_kind": null,
@@ -2272,12 +2272,12 @@
       "observation_date": null,
       "observed_at": null,
       "original_release_at": null,
-      "period_end": "2026-11-30T16:16:52.545621Z",
-      "period_start": "2026-11-30T09:56:00.235316Z",
+      "period_end": "2026-11-30T23:28:27.770175Z",
+      "period_start": "2026-11-30T16:16:52.545621Z",
       "provider": "crypto",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "b7dab3f047f0e0ab37b92e5b71226c444d1eb44799ba6487fbd983fb62aa282b",
+      "raw_sha256": "ef60813c73f44713f823657f2b99879d5e36e59c67c5a9c1404969e9131b1e20",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -2298,7 +2298,7 @@
       "track": "crypto",
       "unit": "USDT tokens over capture interval",
       "universe": null,
-      "value": -13893361.183532715
+      "value": -3473354.9429626465
     },
     {
       "accession": null,
@@ -2310,11 +2310,11 @@
       "discovery_mode": null,
       "discovery_status": null,
       "duration_months": null,
-      "elapsed_capture_seconds": 22852.310305,
+      "elapsed_capture_seconds": 25895.224554,
       "filed_date": null,
       "frequency": "current_snapshot",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.545621Z",
+      "known_by": "2026-11-30T23:28:27.770175Z",
       "label": "CRYPTO_USDC_NET_ISSUANCE_PROXY",
       "layer": 5,
       "measurement_kind": null,
@@ -2331,12 +2331,12 @@
       "observation_date": null,
       "observed_at": null,
       "original_release_at": null,
-      "period_end": "2026-11-30T16:16:52.545621Z",
-      "period_start": "2026-11-30T09:56:00.235316Z",
+      "period_end": "2026-11-30T23:28:27.770175Z",
+      "period_start": "2026-11-30T16:16:52.545621Z",
       "provider": "crypto",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "b7dab3f047f0e0ab37b92e5b71226c444d1eb44799ba6487fbd983fb62aa282b",
+      "raw_sha256": "ef60813c73f44713f823657f2b99879d5e36e59c67c5a9c1404969e9131b1e20",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -2357,7 +2357,7 @@
       "track": "crypto",
       "unit": "USDC tokens over capture interval",
       "universe": null,
-      "value": -31617738.02546692
+      "value": -120845667.33122253
     },
     {
       "accession": null,
@@ -2365,18 +2365,18 @@
       "aggregation_allowed": null,
       "block": null,
       "components": {
-        "USDC": -31617738.02546692,
-        "USDT": -13893361.183532715
+        "USDC": -120845667.33122253,
+        "USDT": -3473354.9429626465
       },
       "covered_funds": null,
       "discovery_mode": null,
       "discovery_status": null,
       "duration_months": null,
-      "elapsed_capture_seconds": 22852.310305,
+      "elapsed_capture_seconds": 25895.224554,
       "filed_date": null,
       "frequency": "current_snapshot",
       "fund_universe": null,
-      "known_by": "2026-11-30T16:16:52.545621Z",
+      "known_by": "2026-11-30T23:28:27.770175Z",
       "label": "CRYPTO_USDT_USDC_NET_ISSUANCE_PROXY",
       "layer": 5,
       "measurement_kind": null,
@@ -2393,12 +2393,12 @@
       "observation_date": null,
       "observed_at": null,
       "original_release_at": null,
-      "period_end": "2026-11-30T16:16:52.545621Z",
-      "period_start": "2026-11-30T09:56:00.235316Z",
+      "period_end": "2026-11-30T23:28:27.770175Z",
+      "period_start": "2026-11-30T16:16:52.545621Z",
       "provider": "crypto",
       "published_date": null,
       "raw_scope": null,
-      "raw_sha256": "b7dab3f047f0e0ab37b92e5b71226c444d1eb44799ba6487fbd983fb62aa282b",
+      "raw_sha256": "ef60813c73f44713f823657f2b99879d5e36e59c67c5a9c1404969e9131b1e20",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -2419,7 +2419,7 @@
       "track": "crypto",
       "unit": "USDT+USDC token change over capture interval",
       "universe": null,
-      "value": -45511099.208999634
+      "value": -124319022.27418518
     },
     {
       "accession": null,
@@ -4351,7 +4351,7 @@
       "filed_date": null,
       "frequency": "daily",
       "fund_universe": null,
-      "known_by": "2026-11-27T20:01:43.237766Z",
+      "known_by": "2026-11-30T23:28:47.340089Z",
       "label": "OFR FICC DVP 레포 잔액 · 잠정",
       "layer": 1,
       "measurement_kind": "reported_repo_outstanding_stock",
@@ -4363,15 +4363,15 @@
       "notes": [
         "BIS 총액과 대출·채권 구성은 중복 합산 금지. OFR 잔액·거래량은 담보 재사용률이 아님"
       ],
-      "observation_date": "2026-11-25",
+      "observation_date": "2026-11-27",
       "observed_at": null,
       "original_release_at": null,
-      "period_end": "2026-11-25",
-      "period_start": "2026-11-25",
+      "period_end": "2026-11-27",
+      "period_start": "2026-11-27",
       "provider": "offshore",
       "published_date": null,
       "raw_scope": "original_official_source_response",
-      "raw_sha256": "be201ed9fbe01ed87836e5693bb2c49066c6b4ff26f71bd8ef39de051b135c19",
+      "raw_sha256": "d3142b41867c464742068a4890432ac36346b0fd41e24a1ae7656af79cd4c685",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -4392,7 +4392,7 @@
       "track": "macro",
       "unit": "USD",
       "universe": null,
-      "value": 3841766615554.02
+      "value": 3863932245477.51
     },
     {
       "accession": null,
@@ -4408,7 +4408,7 @@
       "filed_date": null,
       "frequency": "daily",
       "fund_universe": null,
-      "known_by": "2026-11-27T20:01:43.237766Z",
+      "known_by": "2026-11-30T23:28:47.340089Z",
       "label": "OFR 3자 레포 신규 거래액 · Fed 제외 · 잠정",
       "layer": 1,
       "measurement_kind": "reported_repo_gross_transaction_volume",
@@ -4420,15 +4420,15 @@
       "notes": [
         "BIS 총액과 대출·채권 구성은 중복 합산 금지. OFR 잔액·거래량은 담보 재사용률이 아님"
       ],
-      "observation_date": "2026-11-24",
+      "observation_date": "2026-11-25",
       "observed_at": null,
       "original_release_at": null,
-      "period_end": "2026-11-24",
-      "period_start": "2026-11-24",
+      "period_end": "2026-11-25",
+      "period_start": "2026-11-25",
       "provider": "offshore",
       "published_date": null,
       "raw_scope": "original_official_source_response",
-      "raw_sha256": "be201ed9fbe01ed87836e5693bb2c49066c6b4ff26f71bd8ef39de051b135c19",
+      "raw_sha256": "d3142b41867c464742068a4890432ac36346b0fd41e24a1ae7656af79cd4c685",
       "research_eligible": false,
       "scope": null,
       "seasonal_adjustment": null,
@@ -4449,7 +4449,7 @@
       "track": "macro",
       "unit": "USD",
       "universe": null,
-      "value": 2326400171305.02
+      "value": 2326694789696.88
     },
     {
       "accession": null,
@@ -4516,37 +4516,37 @@
   ],
   "providers": [
     {
-      "checked_at": "2026-11-30T16:16:32.846896Z",
+      "checked_at": "2026-11-30T23:28:14.228501Z",
       "errors": [],
       "label": "FRED · 중앙은행·은행·분포",
-      "last_success_at": "2026-11-30T16:16:32.846904Z",
+      "last_success_at": "2026-11-30T23:28:14.228509Z",
       "provider": "fred",
       "status": "ok",
       "success": 16,
       "total": 16
     },
     {
-      "checked_at": "2026-11-30T16:16:41.692840Z",
+      "checked_at": "2026-11-30T23:28:20.346545Z",
       "errors": [],
       "label": "PBoC · 중국 공식 통계",
-      "last_success_at": "2026-11-30T16:16:41.692845Z",
+      "last_success_at": "2026-11-30T23:28:20.346552Z",
       "provider": "pboc",
       "status": "ok",
       "success": 4,
       "total": 4
     },
     {
-      "checked_at": "2026-11-30T16:16:45.844486Z",
+      "checked_at": "2026-11-30T23:28:25.092056Z",
       "errors": [],
       "label": "SEC 직접 API · 보조 경로",
-      "last_success_at": "2026-11-30T16:16:45.844491Z",
+      "last_success_at": "2026-11-30T23:28:25.092062Z",
       "provider": "buybacks",
       "status": "ok",
       "success": 5,
       "total": 5
     },
     {
-      "checked_at": "2026-11-30T16:16:52.426171Z",
+      "checked_at": "2026-11-30T23:28:27.719006Z",
       "errors": [
         {
           "code": "source_url_not_allowed",
@@ -4565,47 +4565,47 @@
       "total": 5
     },
     {
-      "checked_at": "2026-11-30T16:16:52.854472Z",
+      "checked_at": "2026-11-30T23:28:28.218224Z",
       "errors": [],
       "label": "크립토 · 공급·레버리지",
-      "last_success_at": "2026-11-30T16:16:52.854478Z",
+      "last_success_at": "2026-11-30T23:28:28.218230Z",
       "provider": "crypto",
       "status": "ok",
       "success": 10,
       "total": 10
     },
     {
-      "checked_at": "2026-11-30T16:16:55.442011Z",
+      "checked_at": "2026-11-30T23:28:31.259770Z",
       "errors": [],
       "label": "현물 ETF · BTC·ETH 순유입",
-      "last_success_at": "2026-11-30T16:16:55.442017Z",
+      "last_success_at": "2026-11-30T23:28:31.259776Z",
       "provider": "etf_flows",
       "status": "ok",
       "success": 2,
       "total": 2
     },
     {
-      "checked_at": "2026-11-30T16:16:56.449538Z",
+      "checked_at": "2026-11-30T23:28:31.619729Z",
       "errors": [],
       "label": "채굴사 공시 · 실제 BTC 매도",
-      "last_success_at": "2026-11-30T16:16:56.449547Z",
+      "last_success_at": "2026-11-30T23:28:31.619736Z",
       "provider": "miner_flows",
       "status": "ok",
       "success": 2,
       "total": 2
     },
     {
-      "checked_at": "2026-11-30T16:16:59.750868Z",
+      "checked_at": "2026-11-30T23:28:33.246646Z",
       "errors": [],
       "label": "분포 · ACM·ECB HQLA",
-      "last_success_at": "2026-11-30T16:16:59.750876Z",
+      "last_success_at": "2026-11-30T23:28:33.246654Z",
       "provider": "funding_structure",
       "status": "ok",
       "success": 12,
       "total": 12
     },
     {
-      "checked_at": "2026-11-30T16:17:02.006786Z",
+      "checked_at": "2026-11-30T23:28:34.588196Z",
       "errors": [
         {
           "code": "nyfed_value_withheld_by_source",
@@ -4632,7 +4632,7 @@
       "total": 10
     },
     {
-      "checked_at": "2026-11-30T16:17:13.588021Z",
+      "checked_at": "2026-11-30T23:28:46.655610Z",
       "errors": [
         {
           "code": "http_403",
@@ -4651,17 +4651,17 @@
       "total": 8
     },
     {
-      "checked_at": "2026-11-30T16:17:14.599393Z",
+      "checked_at": "2026-11-30T23:28:47.341679Z",
       "errors": [],
       "label": "BIS 역외 달러 · OFR 레포",
-      "last_success_at": "2026-11-30T16:17:14.599399Z",
+      "last_success_at": "2026-11-30T23:28:47.341685Z",
       "provider": "offshore",
       "status": "ok",
       "success": 5,
       "total": 5
     },
     {
-      "checked_at": "2026-11-30T16:17:14.665436Z",
+      "checked_at": "2026-11-30T23:28:47.392218Z",
       "errors": [
         {
           "code": "http_403",
