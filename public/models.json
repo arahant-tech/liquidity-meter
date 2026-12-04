@@ -1,14 +1,10 @@
 {
-  "asof": "2026-11-25",
-  "checked_at": "2026-12-03T16:41:51.009345Z",
-  "daily_complete": true,
-  "decision_date": "2026-11-27",
-  "generated_at": "2026-12-03T16:41:51.009345Z",
+  "asof": "2026-12-02",
+  "checked_at": "2026-12-04T06:26:05.874788Z",
+  "daily_complete": false,
+  "decision_date": "2026-12-04",
+  "generated_at": "2026-12-04T06:26:05.874788Z",
   "history": [
-    {
-      "d": "2025-12-03",
-      "n": 3
-    },
     {
       "d": "2025-12-10",
       "n": 2
@@ -212,12 +208,16 @@
     {
       "d": "2026-11-25",
       "n": 2
+    },
+    {
+      "d": "2026-12-02",
+      "n": 1
     }
   ],
   "inputs": {
     "BAA10Y": {
-      "last_date": "2026-12-01",
-      "retrieved_at": "2026-12-03T05:42:00.768271Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:26:02.790131Z",
       "status": "ok"
     },
     "DFEDTARU": {
@@ -226,8 +226,8 @@
       "status": "ok"
     },
     "DFII10": {
-      "last_date": "2026-12-01",
-      "retrieved_at": "2026-12-03T05:41:45.606254Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:25:43.654086Z",
       "status": "ok"
     },
     "DTWEXBGS": {
@@ -246,23 +246,23 @@
       "status": "ok"
     },
     "WALCL": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:11.557465Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:32.253854Z",
       "status": "ok"
     },
     "WDTGAL": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:14.542924Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:34.646218Z",
       "status": "ok"
     },
     "WLRRAOL": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:31.442072Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:49.382285Z",
       "status": "ok"
     },
     "WRBWFRBL": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:19.983311Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:39.537755Z",
       "status": "ok"
     }
   },
@@ -289,7 +289,7 @@
   "schema_version": 1,
   "score": {
     "of": 7,
-    "on": 2,
+    "on": 1,
     "voters": [
       "Q1",
       "Q2",
@@ -306,16 +306,16 @@
       "since": "2026-11-25"
     },
     "C2": {
-      "on": 0.2857,
-      "since": "2026-11-25"
+      "on": 0.1429,
+      "since": "2026-12-02"
     },
     "C3": {
       "on": true,
       "since": "2026-09-09"
     },
     "F1": {
-      "on": false,
-      "since": "2026-11-25"
+      "on": true,
+      "since": "2026-12-02"
     },
     "F2": {
       "on": false,
@@ -338,12 +338,12 @@
       "since": "2024-02-07"
     },
     "Q1": {
-      "on": true,
-      "since": "2026-11-11"
+      "on": false,
+      "since": "2026-12-02"
     },
     "Q2": {
-      "on": true,
-      "since": "2026-11-11"
+      "on": false,
+      "since": "2026-12-02"
     },
     "Q3": {
       "on": true,
@@ -354,8 +354,8 @@
       "since": "2026-11-25"
     },
     "Q5": {
-      "on": true,
-      "since": "2026-11-04"
+      "on": false,
+      "since": "2026-12-02"
     },
     "Q6": {
       "on": true,
@@ -366,8 +366,8 @@
       "since": "2026-11-25"
     },
     "Q8": {
-      "on": true,
-      "since": "2026-11-11"
+      "on": false,
+      "since": "2026-12-02"
     }
   },
   "status": "ok",
@@ -375,14 +375,14 @@
   "values": {
     "d_ffr": 0.25,
     "d_m2": 336.7,
-    "d_net": 0.556,
-    "d_real": 0.39,
-    "d_usd": 4.854,
-    "g": 0.176,
-    "g_accel": 0.908,
-    "g_ex_tga": -0.357,
-    "s": 0.017,
-    "v": 0.159
+    "d_net": -0.001,
+    "d_real": 0.49,
+    "d_usd": 4.962,
+    "g": -0.268,
+    "g_accel": 0.324,
+    "g_ex_tga": -0.263,
+    "s": 0.008,
+    "v": -0.276
   },
   "vintage": "current_as_of_retrieval"
 }

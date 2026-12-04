@@ -1,32 +1,32 @@
 {
-  "asof": "2026-11-25",
+  "asof": "2026-12-02",
   "cells": {
     "A": {
-      "share": 0.1809,
+      "share": 0.1807,
       "weeks": 169
     },
     "B+": {
-      "share": 0.1927,
+      "share": 0.1925,
       "weeks": 180
     },
     "B-": {
-      "share": 0.1413,
-      "weeks": 132
+      "share": 0.1422,
+      "weeks": 133
     },
     "C+": {
-      "share": 0.1274,
+      "share": 0.1273,
       "weeks": 119
     },
     "C-": {
-      "share": 0.1253,
+      "share": 0.1251,
       "weeks": 117
     },
     "D": {
-      "share": 0.2323,
+      "share": 0.2321,
       "weeks": 217
     }
   },
-  "checked_at": "2026-12-03T16:41:50.885902Z",
+  "checked_at": "2026-12-04T06:26:05.747248Z",
   "definition": {
     "bucket": "quintile of s + v against strictly earlier weeks since 2009-01-01",
     "candidate": "x = s + v with the Treasury account's contribution removed; own quintiles",
@@ -37,11 +37,11 @@
     "vector": "minus the change in non-reserve liabilities (WALCL − WRBWFRBL)",
     "window_weeks": 13
   },
-  "generated_at": "2026-12-03T16:41:50.885902Z",
+  "generated_at": "2026-12-04T06:26:05.747248Z",
   "inputs": {
     "IORB": {
-      "last_date": "2026-12-02",
-      "retrieved_at": "2026-12-03T05:41:24.621342Z",
+      "last_date": "2026-12-04",
+      "retrieved_at": "2026-12-04T06:25:23.071499Z",
       "status": "ok"
     },
     "SOFR": {
@@ -55,33 +55,33 @@
       "status": "ok"
     },
     "WALCL": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:11.557465Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:32.253854Z",
       "status": "ok"
     },
     "WCURCIR": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:22.772174Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:41.989772Z",
       "status": "ok"
     },
     "WDTGAL": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:14.542924Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:34.646218Z",
       "status": "ok"
     },
     "WLRRAFOIAL": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:34.385558Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:51.820117Z",
       "status": "ok"
     },
     "WLRRAOL": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:31.442072Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:49.382285Z",
       "status": "ok"
     },
     "WRBWFRBL": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-11-28T02:15:19.983311Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-04T06:24:39.537755Z",
       "status": "ok"
     }
   },
@@ -89,69 +89,69 @@
     "agree": true,
     "candidate": {
       "bounds": [
-        -2.5529,
-        -0.9767,
-        0.6995,
-        3.8233
+        -2.5528,
+        -0.976,
+        0.6977,
+        3.8214
       ],
       "bucket": 3,
       "id": "reserve_change_ex_tga_13w",
       "since": "2026-09-30",
       "tilt": "neutral",
-      "tilt_from": 0.6995,
-      "value": -0.3571
+      "tilt_from": 0.6977,
+      "value": -0.2635
     },
     "indicator": {
       "bounds": [
-        -2.8693,
-        -0.8297,
-        1.113,
-        3.8288
+        -2.8677,
+        -0.8231,
+        1.1076,
+        3.8229
       ],
       "bucket": 3,
       "id": "reserve_change_13w",
       "since": "2026-07-29",
       "tilt": "neutral",
-      "tilt_from": 1.113,
-      "value": 0.1758
+      "tilt_from": 1.1076,
+      "value": -0.2679
     },
     "protocol": "tilt-v1",
     "since": "2026-07-29",
     "source": {
-      "direction": 0.159,
-      "driver": "both",
-      "tga": 0.5329,
-      "total": 0.0168
+      "direction": -0.2764,
+      "driver": "none",
+      "tga": -0.0045,
+      "total": 0.0084
     },
     "tilt": "neutral"
   },
   "now": {
     "bounds": [
-      -2.8693,
-      -0.8297,
-      1.113,
-      3.8288
+      -2.8677,
+      -0.8231,
+      1.1076,
+      3.8229
     ],
     "bucket": 3,
-    "cell": "A",
-    "date": "2026-11-25",
-    "g": 0.1758,
+    "cell": "B-",
+    "date": "2026-12-02",
+    "g": -0.2679,
     "levels_billion_usd": {
-      "CUR": 2503.651,
-      "FRRP": 326.828,
-      "L": 6732.044,
-      "R": 2928.659,
-      "RRP": 0.3,
-      "TGA": 923.563
+      "CUR": 2515.845,
+      "FRRP": 333.263,
+      "L": 6737.773,
+      "R": 2911.233,
+      "RRP": 0.876,
+      "TGA": 944.665
     },
-    "s": 0.0168,
-    "v": 0.159,
+    "s": 0.0084,
+    "v": -0.2764,
     "vector_sources": {
-      "cur": -0.4087,
-      "frrp": 0.4253,
-      "other": -0.3966,
-      "rrp": 0.006,
-      "tga": 0.5329
+      "cur": -0.5389,
+      "frrp": 0.3555,
+      "other": -0.0834,
+      "rrp": -0.0052,
+      "tga": -0.0045
     }
   },
   "points": [
@@ -8560,6 +8560,15 @@
       "v": 0.159,
       "x": -0.357,
       "xb": 3
+    },
+    {
+      "b": 3,
+      "c": "B-",
+      "d": "2026-12-02",
+      "s": 0.008,
+      "v": -0.276,
+      "x": -0.263,
+      "xb": 3
     }
   ],
   "reason": null,
@@ -8572,8 +8581,8 @@
       "days": 5,
       "line_bp": 0.0,
       "since": "2026-10-28",
-      "through": "2026-11-25",
-      "value_bp": 2.8
+      "through": "2026-12-02",
+      "value_bp": 9.4
     },
     "reserve_adequacy": {
       "assets_date": "2026-11-18",
@@ -8581,22 +8590,22 @@
       "below": true,
       "line": 12.0,
       "since": "2026-07-22",
-      "value": 11.16
+      "value": 11.1
     },
     "reverse_repo": {
       "above": false,
-      "billion_usd": 0.3,
+      "billion_usd": 0.876,
       "line": 1.0,
       "mean_weeks": 4,
-      "share": 0.0045,
-      "share_mean": 0.0037,
+      "share": 0.013,
+      "share_mean": 0.0062,
       "since": "2025-08-27"
     },
     "total_assets": {
       "above": false,
       "line": 1.0,
       "since": "2026-07-01",
-      "value": 0.0168
+      "value": 0.0084
     }
   }
 }
