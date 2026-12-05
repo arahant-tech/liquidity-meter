@@ -4,8 +4,8 @@
       "age_calendar_days": 1,
       "asset": "BTC",
       "business_date": "2026-12-04",
-      "changed": true,
-      "checked_at": "2026-12-05T09:11:12.099887Z",
+      "changed": false,
+      "checked_at": "2026-12-05T12:42:08.480991Z",
       "covered_funds": 12,
       "error": null,
       "fingerprint": "89e21b290d8fdc979e1488029599e38b6ff3fa267e9d94ccdadb367aad69b375",
@@ -147,8 +147,8 @@
       "age_calendar_days": 1,
       "asset": "ETH",
       "business_date": "2026-12-04",
-      "changed": true,
-      "checked_at": "2026-12-05T09:11:13.234661Z",
+      "changed": false,
+      "checked_at": "2026-12-05T12:42:09.509345Z",
       "covered_funds": 11,
       "error": null,
       "fingerprint": "682d67e3e11b44d22bee7603c2c7b85acfcc5936507e588b5b7fc6de256cab1b",
@@ -294,9 +294,9 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20261205T091110930250Z_5dffc57187ce",
+  "capture_id": "20261205T124207057152Z_fa566fa4357c",
   "errors": [],
-  "fetched_at": "2026-12-05T09:11:13.243110Z",
+  "fetched_at": "2026-12-05T12:42:09.517679Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -565,22 +565,22 @@
   "raw_captures": [
     {
       "asset": "BTC",
-      "raw_path": "raw/20261205T091110930250Z_5dffc57187ce/btc_flow_table.html",
-      "raw_sha256": "bf4d6bb1f31ee47dfa92e942387281397a1ec3fa37538d6bcd847510c2c976d0",
-      "retrieved_at": "2026-12-05T09:11:12.099887Z"
+      "raw_path": "raw/20261205T124207057152Z_fa566fa4357c/btc_flow_table.html",
+      "raw_sha256": "649c22ae0f3f81e97be6f9180f17da289755d788ab311600519b700401edd857",
+      "retrieved_at": "2026-12-05T12:42:08.480991Z"
     },
     {
       "asset": "ETH",
-      "raw_path": "raw/20261205T091110930250Z_5dffc57187ce/eth_flow_table.html",
-      "raw_sha256": "8169f890eb695ae0e465ea56e1dd28f9ec69d7068032dae4458736a9b05a2a2e",
-      "retrieved_at": "2026-12-05T09:11:13.234661Z"
+      "raw_path": "raw/20261205T124207057152Z_fa566fa4357c/eth_flow_table.html",
+      "raw_sha256": "9f72d42974df6f32192864c917f229e3e191d4447c04d98faccf74d89d2ca120",
+      "retrieved_at": "2026-12-05T12:42:09.509345Z"
     }
   ],
   "research_eligible": false,
   "retained_observations": [],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2026-12-05T09:11:10.930250Z",
+  "started_at": "2026-12-05T12:42:07.057152Z",
   "status": "ok",
   "success": 2,
   "total": 2
