@@ -5,7 +5,7 @@
       "asset": "BTC",
       "business_date": "2026-12-04",
       "changed": false,
-      "checked_at": "2026-12-07T10:34:22.164710Z",
+      "checked_at": "2026-12-07T22:58:26.475513Z",
       "covered_funds": 12,
       "error": null,
       "fingerprint": "89e21b290d8fdc979e1488029599e38b6ff3fa267e9d94ccdadb367aad69b375",
@@ -91,7 +91,12 @@
         "frequency": "daily_business_date",
         "known_by": "2026-12-05T09:11:12.099887Z",
         "label": "BTC 현물 ETF · 일별 순유입 (Farside)",
-        "latest_excluded_dates": [],
+        "latest_excluded_dates": [
+          {
+            "date": "2026-12-07",
+            "reason": "current_new_york_date_provisional"
+          }
+        ],
         "layer": 5,
         "method": "publisher_reported_net_flow",
         "notes": [
@@ -148,7 +153,7 @@
       "asset": "ETH",
       "business_date": "2026-12-04",
       "changed": false,
-      "checked_at": "2026-12-07T10:34:23.041465Z",
+      "checked_at": "2026-12-07T22:58:27.527190Z",
       "covered_funds": 11,
       "error": null,
       "fingerprint": "682d67e3e11b44d22bee7603c2c7b85acfcc5936507e588b5b7fc6de256cab1b",
@@ -228,7 +233,12 @@
         "frequency": "daily_business_date",
         "known_by": "2026-12-05T09:11:13.234661Z",
         "label": "ETH 현물 ETF · 일별 순유입 (Farside)",
-        "latest_excluded_dates": [],
+        "latest_excluded_dates": [
+          {
+            "date": "2026-12-07",
+            "reason": "current_new_york_date_provisional"
+          }
+        ],
         "layer": 5,
         "method": "publisher_reported_net_flow",
         "notes": [
@@ -294,9 +304,9 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20261207T103421027050Z_ec15aa9e1241",
+  "capture_id": "20261207T225824990022Z_617557df17b5",
   "errors": [],
-  "fetched_at": "2026-12-07T10:34:23.052914Z",
+  "fetched_at": "2026-12-07T22:58:27.535035Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -389,7 +399,12 @@
       "frequency": "daily_business_date",
       "known_by": "2026-12-05T09:11:12.099887Z",
       "label": "BTC 현물 ETF · 일별 순유입 (Farside)",
-      "latest_excluded_dates": [],
+      "latest_excluded_dates": [
+        {
+          "date": "2026-12-07",
+          "reason": "current_new_york_date_provisional"
+        }
+      ],
       "layer": 5,
       "method": "publisher_reported_net_flow",
       "notes": [
@@ -513,7 +528,12 @@
       "frequency": "daily_business_date",
       "known_by": "2026-12-05T09:11:13.234661Z",
       "label": "ETH 현물 ETF · 일별 순유입 (Farside)",
-      "latest_excluded_dates": [],
+      "latest_excluded_dates": [
+        {
+          "date": "2026-12-07",
+          "reason": "current_new_york_date_provisional"
+        }
+      ],
       "layer": 5,
       "method": "publisher_reported_net_flow",
       "notes": [
@@ -565,22 +585,22 @@
   "raw_captures": [
     {
       "asset": "BTC",
-      "raw_path": "raw/20261207T103421027050Z_ec15aa9e1241/btc_flow_table.html",
-      "raw_sha256": "34e1a549d73680c9deebf55905add11fe3dcbd1c83fb6d6828ad69a87a5b88b9",
-      "retrieved_at": "2026-12-07T10:34:22.164710Z"
+      "raw_path": "raw/20261207T225824990022Z_617557df17b5/btc_flow_table.html",
+      "raw_sha256": "a4cf6c55241b8d8a1628e014e32ac87e96d2baf8822716a7dc508df75a78daad",
+      "retrieved_at": "2026-12-07T22:58:26.475513Z"
     },
     {
       "asset": "ETH",
-      "raw_path": "raw/20261207T103421027050Z_ec15aa9e1241/eth_flow_table.html",
-      "raw_sha256": "0c96206f478bf7975f2f63fc76eb54e7aad9b78d6848c2df131c806515f17f5d",
-      "retrieved_at": "2026-12-07T10:34:23.041465Z"
+      "raw_path": "raw/20261207T225824990022Z_617557df17b5/eth_flow_table.html",
+      "raw_sha256": "b10ed3f6e1af63a0b1cdeea90823899bd8c219474e5a05203acc2969613f9101",
+      "retrieved_at": "2026-12-07T22:58:27.527190Z"
     }
   ],
   "research_eligible": false,
   "retained_observations": [],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2026-12-07T10:34:21.027050Z",
+  "started_at": "2026-12-07T22:58:24.990022Z",
   "status": "ok",
   "success": 2,
   "total": 2

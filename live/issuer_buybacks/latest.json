@@ -13,12 +13,17 @@
   ],
   "errors": [
     {
+      "code": "quarter_column_missing_or_ambiguous",
+      "stage": "MSFT",
+      "ticker": "MSFT"
+    },
+    {
       "code": "source_url_not_allowed",
       "stage": "V",
       "ticker": "V"
     }
   ],
-  "fetched_at": "2026-12-07T10:34:20.519537Z",
+  "fetched_at": "2026-12-07T22:58:24.397745Z",
   "limitations": [
     "The fixed five-company convenience panel is not market-wide buybacks and is not representative.",
     "Cash settlement can differ from market purchase execution timing, including accelerated repurchase settlements.",
@@ -31,56 +36,13 @@
     {
       "aggregation_allowed": false,
       "block": "terminal_flows",
-      "cik": "0000789019",
-      "coverage": "single_issuer_not_market_aggregate",
-      "currency": "USD",
-      "discovery_mode": "official_latest_earnings_link",
-      "discovery_status": "automatic",
-      "duration_months": 3,
-      "fetched_at": "2026-12-07T10:34:17.425388Z",
-      "fiscal_quarter": 1,
-      "fiscal_year": 2027,
-      "frequency": "quarterly",
-      "id": "IR_BUYBACKS_MSFT",
-      "issuer": "Microsoft",
-      "known_by": "2026-10-28T23:20:37.579499Z",
-      "layer": 4,
-      "measurement_kind": "reported_repurchase_cash_payment",
-      "name": "Microsoft reported common-stock repurchase cash payments",
-      "not_additive_with": [
-        "SEC_BUYBACKS_MSFT"
-      ],
-      "original_release_at": null,
-      "overlap_group": "MSFT_common_stock_cash_repurchase",
-      "period": "2026-09-30",
-      "period_end": "2026-09-30",
-      "period_start": "2026-07-01",
-      "publication_precision": "date_only",
-      "published_date": "2026-10-28",
-      "raw_path": "raw/issuer_buybacks/0ce9bc57f180f593d156bce28dbc5c4a92bd42a92b9b6aca6f4cef1779c14d0c.html",
-      "raw_signed_value": -4379.0,
-      "requested_url": "https://aka.ms/latestearnings",
-      "research_eligible": false,
-      "series_id": "IR_BUYBACKS_MSFT",
-      "source_label": "Common stock repurchased",
-      "source_sha256": "0ce9bc57f180f593d156bce28dbc5c4a92bd42a92b9b6aca6f4cef1779c14d0c",
-      "source_url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast",
-      "ticker": "MSFT",
-      "track": "equity",
-      "unit": "million USD",
-      "units": "million USD",
-      "value": 4379.0
-    },
-    {
-      "aggregation_allowed": false,
-      "block": "terminal_flows",
       "cik": "0000320193",
       "coverage": "fixed_five_issuer_convenience_panel_not_market_aggregate",
       "currency": "USD",
       "discovery_mode": "official_newsroom_latest_release",
       "discovery_status": "automatic",
       "duration_months": 12,
-      "fetched_at": "2026-12-07T10:34:18.563076Z",
+      "fetched_at": "2026-12-07T22:58:22.575353Z",
       "frequency": "annual",
       "id": "IR_BUYBACKS_AAPL",
       "issuer": "Apple",
@@ -129,7 +91,7 @@
       "discovery_mode": "official_public_financial_report_feed",
       "discovery_status": "automatic",
       "duration_months": 3,
-      "fetched_at": "2026-12-07T10:34:19.257918Z",
+      "fetched_at": "2026-12-07T22:58:23.195443Z",
       "frequency": "quarterly",
       "id": "IR_BUYBACKS_GOOGL",
       "issuer": "Alphabet",
@@ -173,7 +135,7 @@
       "discovery_mode": "registered_official_document",
       "discovery_status": "blocked",
       "duration_months": 3,
-      "fetched_at": "2026-12-07T10:34:20.002602Z",
+      "fetched_at": "2026-12-07T22:58:23.856370Z",
       "frequency": "quarterly",
       "id": "IR_BUYBACKS_META",
       "issuer": "Meta Platforms",
@@ -255,30 +217,73 @@
       "unit": "million USD",
       "units": "million USD",
       "value": 16430.0
+    },
+    {
+      "aggregation_allowed": false,
+      "block": "terminal_flows",
+      "cik": "0000789019",
+      "coverage": "single_issuer_not_market_aggregate",
+      "currency": "USD",
+      "discovery_mode": "official_latest_earnings_link",
+      "discovery_status": "automatic",
+      "duration_months": 3,
+      "fetched_at": "2026-12-07T10:34:17.425388Z",
+      "fiscal_quarter": 1,
+      "fiscal_year": 2027,
+      "frequency": "quarterly",
+      "id": "IR_BUYBACKS_MSFT",
+      "issuer": "Microsoft",
+      "known_by": "2026-10-28T23:20:37.579499Z",
+      "layer": 4,
+      "measurement_kind": "reported_repurchase_cash_payment",
+      "name": "Microsoft reported common-stock repurchase cash payments",
+      "not_additive_with": [
+        "SEC_BUYBACKS_MSFT"
+      ],
+      "original_release_at": null,
+      "overlap_group": "MSFT_common_stock_cash_repurchase",
+      "period": "2026-09-30",
+      "period_end": "2026-09-30",
+      "period_start": "2026-07-01",
+      "publication_precision": "date_only",
+      "published_date": "2026-10-28",
+      "raw_path": "raw/issuer_buybacks/0ce9bc57f180f593d156bce28dbc5c4a92bd42a92b9b6aca6f4cef1779c14d0c.html",
+      "raw_signed_value": -4379.0,
+      "requested_url": "https://aka.ms/latestearnings",
+      "research_eligible": false,
+      "series_id": "IR_BUYBACKS_MSFT",
+      "source_label": "Common stock repurchased",
+      "source_sha256": "0ce9bc57f180f593d156bce28dbc5c4a92bd42a92b9b6aca6f4cef1779c14d0c",
+      "source_url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast",
+      "ticker": "MSFT",
+      "track": "equity",
+      "unit": "million USD",
+      "units": "million USD",
+      "value": 4379.0
     }
   ],
   "sources": [
     {
-      "fetched_at": "2026-12-07T10:34:16.747827Z",
-      "known_by": "2026-12-07T10:34:16.747827Z",
+      "fetched_at": "2026-12-07T22:58:20.314158Z",
+      "known_by": "2026-12-07T22:58:20.314158Z",
       "original_release_at": null,
-      "raw_path": "raw/issuer_buybacks/e2c7b1d4253267044ef09b0206197756ebf157d00c511b82cc71312a03c029b6.html",
+      "raw_path": "raw/issuer_buybacks/f6cc1a141fe3c02d56784e2e06143af75838c33173880651f808293e5b6b8bde.html",
       "requested_url": "https://www.microsoft.com/en-us/Investor/earnings/",
-      "source_sha256": "e2c7b1d4253267044ef09b0206197756ebf157d00c511b82cc71312a03c029b6",
+      "source_sha256": "f6cc1a141fe3c02d56784e2e06143af75838c33173880651f808293e5b6b8bde",
       "source_url": "https://www.microsoft.com/en-us/Investor/earnings/default"
     },
     {
-      "fetched_at": "2026-12-07T10:34:17.425388Z",
-      "known_by": "2026-12-07T10:34:17.425388Z",
+      "fetched_at": "2026-12-07T22:58:20.825633Z",
+      "known_by": "2026-12-07T22:58:20.825633Z",
       "original_release_at": null,
-      "raw_path": "raw/issuer_buybacks/36de85a51503756472f73ba7e433db8d59d573e765f1c6a8ba3952f220b43bc3.html",
+      "raw_path": "raw/issuer_buybacks/8c460a8e980c8169c834fcae685fbf673b236de5d62d9a43d665ee77ca6a3014.html",
       "requested_url": "https://aka.ms/latestearnings",
-      "source_sha256": "36de85a51503756472f73ba7e433db8d59d573e765f1c6a8ba3952f220b43bc3",
+      "source_sha256": "8c460a8e980c8169c834fcae685fbf673b236de5d62d9a43d665ee77ca6a3014",
       "source_url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast"
     },
     {
-      "fetched_at": "2026-12-07T10:34:18.078491Z",
-      "known_by": "2026-12-07T10:34:18.078491Z",
+      "fetched_at": "2026-12-07T22:58:21.078803Z",
+      "known_by": "2026-12-07T22:58:21.078803Z",
       "original_release_at": null,
       "raw_path": "raw/issuer_buybacks/ed19a6c811066a4577b4e9b75badb9ad37e340e0470c1ad10df59eb132158272.html",
       "requested_url": "https://www.apple.com/newsroom/topics/company-news/",
@@ -286,17 +291,17 @@
       "source_url": "https://www.apple.com/newsroom/topics/company-news/"
     },
     {
-      "fetched_at": "2026-12-07T10:34:18.136988Z",
-      "known_by": "2026-12-07T10:34:18.136988Z",
+      "fetched_at": "2026-12-07T22:58:21.676807Z",
+      "known_by": "2026-12-07T22:58:21.676807Z",
       "original_release_at": null,
-      "raw_path": "raw/issuer_buybacks/0b6118840fd45c4225a56052360cdfbd67838d5c1d13c4eff8516e9677b2febf.html",
+      "raw_path": "raw/issuer_buybacks/0d79d709c2d7f538e9727263168980ef517ce8273afde2dc56a1c40ab07d636f.html",
       "requested_url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
-      "source_sha256": "0b6118840fd45c4225a56052360cdfbd67838d5c1d13c4eff8516e9677b2febf",
+      "source_sha256": "0d79d709c2d7f538e9727263168980ef517ce8273afde2dc56a1c40ab07d636f",
       "source_url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
     },
     {
-      "fetched_at": "2026-12-07T10:34:18.563076Z",
-      "known_by": "2026-12-07T10:34:18.563076Z",
+      "fetched_at": "2026-12-07T22:58:22.575353Z",
+      "known_by": "2026-12-07T22:58:22.575353Z",
       "original_release_at": null,
       "raw_path": "raw/issuer_buybacks/bf4b4b934fd06703a63feb63c2e4f5b0c6bd17cb96d3a67a7188307d71034d83.pdf",
       "requested_url": "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf",
@@ -304,8 +309,8 @@
       "source_url": "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf"
     },
     {
-      "fetched_at": "2026-12-07T10:34:19.031719Z",
-      "known_by": "2026-12-07T10:34:19.031719Z",
+      "fetched_at": "2026-12-07T22:58:23.101041Z",
+      "known_by": "2026-12-07T22:58:23.101041Z",
       "original_release_at": null,
       "raw_path": "raw/issuer_buybacks/ec18efd730f207ca67cb90adbbaa0b4011b3c75f9b2f25237066b1e36ee837f7.json",
       "requested_url": "https://abc.xyz/feed/FinancialReport.svc/GetFinancialReportList?year=2026&reportSubType=Quarterly+Report&reportSubTypeList=Quarterly+Report",
@@ -313,8 +318,8 @@
       "source_url": "https://abc.xyz/feed/FinancialReport.svc/GetFinancialReportList?year=2026&reportSubType=Quarterly+Report&reportSubTypeList=Quarterly+Report"
     },
     {
-      "fetched_at": "2026-12-07T10:34:19.257918Z",
-      "known_by": "2026-12-07T10:34:19.257918Z",
+      "fetched_at": "2026-12-07T22:58:23.195443Z",
+      "known_by": "2026-12-07T22:58:23.195443Z",
       "original_release_at": null,
       "raw_path": "raw/issuer_buybacks/2f9b94e9194ea4b462bf754c4b651615ab53518b314550f3402b27aabf0735e9.pdf",
       "requested_url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf",
@@ -322,8 +327,8 @@
       "source_url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf"
     },
     {
-      "fetched_at": "2026-12-07T10:34:19.806122Z",
-      "known_by": "2026-12-07T10:34:19.806122Z",
+      "fetched_at": "2026-12-07T22:58:23.792120Z",
+      "known_by": "2026-12-07T22:58:23.792120Z",
       "original_release_at": null,
       "raw_path": "raw/issuer_buybacks/c705565e5fac85d5c1302ee33ab1e123ed2538fb58a5f25a2f9dc64cf9339ca9.json",
       "requested_url": "https://investor.atmeta.com/feed/FinancialReport.svc/GetFinancialReportList?year=2026&reportSubType=Quarterly+Report&reportSubTypeList=Quarterly+Report",
@@ -331,8 +336,8 @@
       "source_url": "https://investor.atmeta.com/feed/FinancialReport.svc/GetFinancialReportList?year=2026&reportSubType=Quarterly+Report&reportSubTypeList=Quarterly+Report"
     },
     {
-      "fetched_at": "2026-12-07T10:34:20.002602Z",
-      "known_by": "2026-12-07T10:34:20.002602Z",
+      "fetched_at": "2026-12-07T22:58:23.856370Z",
+      "known_by": "2026-12-07T22:58:23.856370Z",
       "original_release_at": null,
       "raw_path": "raw/issuer_buybacks/b3b181046d78b553af6547e45e5907496fb343ecbc7ffad4003ba74b08db8564.pdf",
       "requested_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/Meta-06-30-2026-Exhibit-99-1-FINAL.pdf",
@@ -340,8 +345,8 @@
       "source_url": "https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/Meta-06-30-2026-Exhibit-99-1-FINAL.pdf"
     },
     {
-      "fetched_at": "2026-12-07T10:34:20.519182Z",
-      "known_by": "2026-12-07T10:34:20.519182Z",
+      "fetched_at": "2026-12-07T22:58:24.397409Z",
+      "known_by": "2026-12-07T22:58:24.397409Z",
       "original_release_at": null,
       "raw_path": "raw/issuer_buybacks/5eab1223ce403dc3f31a677c1c40f67853e29d7f9292b6bbf1dc77070cb76e5d.json",
       "requested_url": "https://investor.visa.com/feed/FinancialReport.svc/GetFinancialReportList?year=2026&reportSubType=Quarterly+Report&reportSubTypeList=Quarterly+Report",
@@ -350,6 +355,6 @@
     }
   ],
   "status": "partial",
-  "success_count": 4,
+  "success_count": 3,
   "total_series": 5
 }
