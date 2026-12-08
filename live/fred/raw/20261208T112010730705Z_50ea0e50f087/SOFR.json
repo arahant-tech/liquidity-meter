@@ -1,64 +1,63 @@
 {
-  "known_by": "2026-12-08T08:16:35.745549Z",
+  "known_by": "2026-12-08T11:20:16.816498Z",
   "metadata_response": {
     "realtime_end": "2026-12-08",
     "realtime_start": "2026-12-08",
     "seriess": [
       {
-        "frequency": "Weekly, Ending Wednesday",
-        "frequency_short": "W",
-        "id": "TOTLL",
-        "last_updated": "2026-12-04 15:18:45-06",
-        "notes": "data source (https://www.federalreserve.gov/apps/ContactUs/feedback.aspx?refurl=/releases/h8/%). For questions on FRED functionality, please contact us here (https://fred.stlouisfed.org/contactus/).</p>",
-        "observation_end": "2026-11-25",
-        "observation_start": "1973-01-03",
-        "popularity": 64,
+        "frequency": "Daily",
+        "frequency_short": "D",
+        "id": "SOFR",
+        "last_updated": "2026-12-07 07:02:24-06",
+        "observation_end": "2026-12-04",
+        "observation_start": "2018-04-03",
+        "popularity": 89,
         "realtime_end": "2026-12-08",
         "realtime_start": "2026-12-08",
-        "seasonal_adjustment": "Seasonally Adjusted",
-        "seasonal_adjustment_short": "SA",
-        "title": "Loans and Leases in Bank Credit, All Commercial Banks",
-        "units": "Billions of U.S. Dollars",
-        "units_short": "Bil. of U.S. $"
+        "seasonal_adjustment": "Not Seasonally Adjusted",
+        "seasonal_adjustment_short": "NSA",
+        "title": "Secured Overnight Financing Rate",
+        "units": "Percent",
+        "units_short": "%"
       }
     ]
   },
   "observation_response": {
-    "count": 2813,
+    "count": 2264,
     "file_type": "json",
     "limit": 5,
     "observation_end": "2026-12-08",
     "observation_start": "1600-01-01",
     "observations": [
       {
-        "date": "2026-11-25",
+        "date": "2026-12-04",
         "realtime_end": "2026-12-08",
         "realtime_start": "2026-12-08",
-        "value": "14289.0001"
+        "value": "3.91"
       },
       {
-        "date": "2026-11-18",
+        "date": "2026-12-03",
         "realtime_end": "2026-12-08",
         "realtime_start": "2026-12-08",
-        "value": "14267.3525"
+        "value": "3.93"
       },
       {
-        "date": "2026-11-11",
+        "date": "2026-12-02",
         "realtime_end": "2026-12-08",
         "realtime_start": "2026-12-08",
-        "value": "14265.7001"
+        "value": "3.99"
       },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-01",
         "realtime_end": "2026-12-08",
         "realtime_start": "2026-12-08",
-        "value": "14227.5357"
+        "value": "4.02"
       },
       {
-        "date": "2026-10-28",
+        "date": "2026-11-30",
         "realtime_end": "2026-12-08",
         "realtime_start": "2026-12-08",
-        "value": "14218.1027"
+        "value": "4.03"
       }
     ],
     "offset": 0,
@@ -76,14 +75,14 @@
       "output_type": 1,
       "realtime_end": "2026-12-08",
       "realtime_start": "2026-12-08",
-      "series_id": "TOTLL",
+      "series_id": "SOFR",
       "sort_order": "desc",
       "units": "lin"
     },
     "provider": "FRED"
   },
   "research_eligible": false,
-  "retrieved_at": "2026-12-08T08:16:35.745549Z",
+  "retrieved_at": "2026-12-08T11:20:16.816498Z",
   "schema_version": 1,
-  "series_id": "TOTLL"
+  "series_id": "SOFR"
 }
