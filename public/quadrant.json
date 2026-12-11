@@ -26,7 +26,7 @@
       "weeks": 217
     }
   },
-  "checked_at": "2026-12-11T21:02:13.816478Z",
+  "checked_at": "2026-12-11T21:33:21.486266Z",
   "definition": {
     "bucket": "quintile of s + v against strictly earlier weeks since 2009-01-01",
     "candidate": "x = s + v with the Treasury account's contribution removed; own quintiles",
@@ -37,11 +37,11 @@
     "vector": "minus the change in non-reserve liabilities (WALCL − WRBWFRBL)",
     "window_weeks": 13
   },
-  "generated_at": "2026-12-11T21:02:13.816478Z",
+  "generated_at": "2026-12-11T21:33:21.486266Z",
   "inputs": {
     "IORB": {
-      "last_date": "2026-12-10",
-      "retrieved_at": "2026-12-11T03:37:02.029552Z",
+      "last_date": "2026-12-11",
+      "retrieved_at": "2026-12-11T21:32:33.654196Z",
       "status": "ok"
     },
     "SOFR": {
@@ -50,8 +50,8 @@
       "status": "ok"
     },
     "TLAACBW027NBOG": {
-      "last_date": "2026-11-25",
-      "retrieved_at": "2026-12-04T22:47:21.882161Z",
+      "last_date": "2026-12-02",
+      "retrieved_at": "2026-12-11T21:32:54.849032Z",
       "status": "ok"
     },
     "WALCL": {
@@ -8594,7 +8594,7 @@
       "value_bp": 1.4
     },
     "reserve_adequacy": {
-      "assets_date": "2026-11-25",
+      "assets_date": "2026-12-02",
       "band_high": 13.0,
       "below": true,
       "line": 12.0,
