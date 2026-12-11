@@ -1,14 +1,10 @@
 {
-  "asof": "2026-12-02",
-  "checked_at": "2026-12-10T10:54:21.125855Z",
-  "daily_complete": true,
-  "decision_date": "2026-12-04",
-  "generated_at": "2026-12-10T10:54:21.125855Z",
+  "asof": "2026-12-09",
+  "checked_at": "2026-12-11T03:37:49.461408Z",
+  "daily_complete": false,
+  "decision_date": "2026-12-11",
+  "generated_at": "2026-12-11T03:37:49.461408Z",
   "history": [
-    {
-      "d": "2025-12-10",
-      "n": 2
-    },
     {
       "d": "2025-12-17",
       "n": 1
@@ -212,12 +208,16 @@
     {
       "d": "2026-12-02",
       "n": 1
+    },
+    {
+      "d": "2026-12-09",
+      "n": 2
     }
   ],
   "inputs": {
     "BAA10Y": {
-      "last_date": "2026-12-08",
-      "retrieved_at": "2026-12-09T22:49:28.093366Z",
+      "last_date": "2026-12-09",
+      "retrieved_at": "2026-12-11T03:37:46.805531Z",
       "status": "ok"
     },
     "DFEDTARU": {
@@ -226,8 +226,8 @@
       "status": "ok"
     },
     "DFII10": {
-      "last_date": "2026-12-08",
-      "retrieved_at": "2026-12-09T22:49:09.927764Z",
+      "last_date": "2026-12-09",
+      "retrieved_at": "2026-12-11T03:37:28.016368Z",
       "status": "ok"
     },
     "DTWEXBGS": {
@@ -241,28 +241,28 @@
       "status": "ok"
     },
     "VIXCLS": {
-      "last_date": "2026-12-08",
-      "retrieved_at": "2026-12-09T21:16:17.140457Z",
+      "last_date": "2026-12-09",
+      "retrieved_at": "2026-12-11T03:37:49.271035Z",
       "status": "ok"
     },
     "WALCL": {
-      "last_date": "2026-12-02",
-      "retrieved_at": "2026-12-04T06:24:32.253854Z",
+      "last_date": "2026-12-09",
+      "retrieved_at": "2026-12-11T03:36:07.290076Z",
       "status": "ok"
     },
     "WDTGAL": {
-      "last_date": "2026-12-02",
-      "retrieved_at": "2026-12-04T06:24:34.646218Z",
+      "last_date": "2026-12-09",
+      "retrieved_at": "2026-12-11T03:36:09.792389Z",
       "status": "ok"
     },
     "WLRRAOL": {
-      "last_date": "2026-12-02",
-      "retrieved_at": "2026-12-04T06:24:49.382285Z",
+      "last_date": "2026-12-09",
+      "retrieved_at": "2026-12-11T03:36:25.817870Z",
       "status": "ok"
     },
     "WRBWFRBL": {
-      "last_date": "2026-12-02",
-      "retrieved_at": "2026-12-04T06:24:39.537755Z",
+      "last_date": "2026-12-09",
+      "retrieved_at": "2026-12-11T03:36:15.003765Z",
       "status": "ok"
     }
   },
@@ -289,7 +289,7 @@
   "schema_version": 1,
   "score": {
     "of": 7,
-    "on": 1,
+    "on": 2,
     "voters": [
       "Q1",
       "Q2",
@@ -306,16 +306,16 @@
       "since": "2026-11-25"
     },
     "C2": {
-      "on": 0.1429,
-      "since": "2026-12-02"
+      "on": 0.2857,
+      "since": "2026-12-09"
     },
     "C3": {
       "on": true,
       "since": "2026-09-09"
     },
     "F1": {
-      "on": true,
-      "since": "2026-12-02"
+      "on": false,
+      "since": "2026-12-09"
     },
     "F2": {
       "on": false,
@@ -338,12 +338,12 @@
       "since": "2024-02-07"
     },
     "Q1": {
-      "on": false,
-      "since": "2026-12-02"
+      "on": true,
+      "since": "2026-12-09"
     },
     "Q2": {
-      "on": false,
-      "since": "2026-12-02"
+      "on": true,
+      "since": "2026-12-09"
     },
     "Q3": {
       "on": true,
@@ -354,35 +354,35 @@
       "since": "2026-11-25"
     },
     "Q5": {
-      "on": false,
-      "since": "2026-12-02"
+      "on": true,
+      "since": "2026-12-09"
     },
     "Q6": {
-      "on": true,
-      "since": "2026-10-28"
+      "on": false,
+      "since": "2026-12-09"
     },
     "Q7": {
       "on": false,
       "since": "2026-11-25"
     },
     "Q8": {
-      "on": false,
-      "since": "2026-12-02"
+      "on": true,
+      "since": "2026-12-09"
     }
   },
   "status": "ok",
   "study": "models-2026-11",
   "values": {
     "d_ffr": 0.25,
-    "d_m2": 336.7,
-    "d_net": -0.001,
-    "d_real": 0.53,
-    "d_usd": 5.493,
-    "g": -0.268,
-    "g_accel": 0.324,
-    "g_ex_tga": -0.263,
-    "s": 0.008,
-    "v": -0.276
+    "d_m2": 355.5,
+    "d_net": 0.346,
+    "d_real": 0.26,
+    "d_usd": 5.514,
+    "g": 0.095,
+    "g_accel": -0.236,
+    "g_ex_tga": -0.212,
+    "s": 0.037,
+    "v": 0.058
   },
   "vintage": "current_as_of_retrieval"
 }
