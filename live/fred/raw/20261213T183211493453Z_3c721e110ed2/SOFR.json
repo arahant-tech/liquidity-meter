@@ -1,64 +1,63 @@
 {
-  "known_by": "2026-12-13T17:56:17.249821Z",
+  "known_by": "2026-12-13T18:32:16.808707Z",
   "metadata_response": {
     "realtime_end": "2026-12-13",
     "realtime_start": "2026-12-13",
     "seriess": [
       {
-        "frequency": "Quarterly",
-        "frequency_short": "Q",
-        "id": "DRTSCILM",
-        "last_updated": "2026-11-02 13:02:14-06",
-        "notes": "data source (https://www.federalreserve.gov/apps/ContactUs/feedback.aspx?refurl=/data/SLOOS%). For questions on FRED functionality, please contact us here (https://fred.stlouisfed.org/contactus/).</p>",
-        "observation_end": "2026-10-01",
-        "observation_start": "1990-04-01",
-        "popularity": 68,
+        "frequency": "Daily",
+        "frequency_short": "D",
+        "id": "SOFR",
+        "last_updated": "2026-12-11 07:02:24-06",
+        "observation_end": "2026-12-10",
+        "observation_start": "2018-04-03",
+        "popularity": 89,
         "realtime_end": "2026-12-13",
         "realtime_start": "2026-12-13",
         "seasonal_adjustment": "Not Seasonally Adjusted",
         "seasonal_adjustment_short": "NSA",
-        "title": "Net Percentage of Domestic Banks Tightening Standards for Commercial and Industrial Loans to Large and Middle-Market Firms",
+        "title": "Secured Overnight Financing Rate",
         "units": "Percent",
         "units_short": "%"
       }
     ]
   },
   "observation_response": {
-    "count": 147,
+    "count": 2268,
     "file_type": "json",
     "limit": 5,
     "observation_end": "2026-12-13",
     "observation_start": "1600-01-01",
     "observations": [
       {
-        "date": "2026-10-01",
+        "date": "2026-12-10",
         "realtime_end": "2026-12-13",
         "realtime_start": "2026-12-13",
-        "value": "1.7"
+        "value": "4.15"
       },
       {
-        "date": "2026-07-01",
+        "date": "2026-12-09",
         "realtime_end": "2026-12-13",
         "realtime_start": "2026-12-13",
-        "value": "0"
+        "value": "3.91"
       },
       {
-        "date": "2026-04-01",
+        "date": "2026-12-08",
         "realtime_end": "2026-12-13",
         "realtime_start": "2026-12-13",
-        "value": "8.1"
+        "value": "3.91"
       },
       {
-        "date": "2026-01-01",
+        "date": "2026-12-07",
         "realtime_end": "2026-12-13",
         "realtime_start": "2026-12-13",
-        "value": "5.3"
+        "value": "3.91"
       },
       {
-        "date": "2025-10-01",
+        "date": "2026-12-04",
         "realtime_end": "2026-12-13",
         "realtime_start": "2026-12-13",
-        "value": "6.5"
+        "value": "3.91"
       }
     ],
     "offset": 0,
@@ -76,14 +75,14 @@
       "output_type": 1,
       "realtime_end": "2026-12-13",
       "realtime_start": "2026-12-13",
-      "series_id": "DRTSCILM",
+      "series_id": "SOFR",
       "sort_order": "desc",
       "units": "lin"
     },
     "provider": "FRED"
   },
   "research_eligible": false,
-  "retrieved_at": "2026-12-13T17:56:17.249821Z",
+  "retrieved_at": "2026-12-13T18:32:16.808707Z",
   "schema_version": 1,
-  "series_id": "DRTSCILM"
+  "series_id": "SOFR"
 }
