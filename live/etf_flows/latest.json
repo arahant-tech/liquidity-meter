@@ -5,7 +5,7 @@
       "asset": "BTC",
       "business_date": "2026-12-11",
       "changed": false,
-      "checked_at": "2026-12-15T05:44:28.651265Z",
+      "checked_at": "2026-12-16T01:19:00.852261Z",
       "covered_funds": 12,
       "error": null,
       "fingerprint": "ee6acf6ff125d8e3dd5e89ac035c3018cb3220319513c63102517c7e48fa7124",
@@ -95,6 +95,10 @@
           {
             "date": "2026-12-14",
             "reason": "missing_or_nonnumeric_component"
+          },
+          {
+            "date": "2026-12-15",
+            "reason": "current_new_york_date_provisional"
           }
         ],
         "layer": 5,
@@ -154,7 +158,7 @@
       "asset": "ETH",
       "business_date": "2026-12-14",
       "changed": false,
-      "checked_at": "2026-12-15T05:44:31.424956Z",
+      "checked_at": "2026-12-16T01:19:01.635740Z",
       "covered_funds": 11,
       "error": null,
       "fingerprint": "49f1cbd0acb5c2f00946bbbd03e287e36e8111ffd5fb0caf58dcd1c612e9d84b",
@@ -234,7 +238,12 @@
         "frequency": "daily_business_date",
         "known_by": "2026-12-15T05:17:27.758183Z",
         "label": "ETH 현물 ETF · 일별 순유입 (Farside)",
-        "latest_excluded_dates": [],
+        "latest_excluded_dates": [
+          {
+            "date": "2026-12-15",
+            "reason": "current_new_york_date_provisional"
+          }
+        ],
         "layer": 5,
         "method": "publisher_reported_net_flow",
         "notes": [
@@ -300,9 +309,9 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20261215T054427517297Z_2bff12565661",
+  "capture_id": "20261216T011859633510Z_97ef243fdbd6",
   "errors": [],
-  "fetched_at": "2026-12-15T05:44:31.432656Z",
+  "fetched_at": "2026-12-16T01:19:01.643636Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -399,6 +408,10 @@
         {
           "date": "2026-12-14",
           "reason": "missing_or_nonnumeric_component"
+        },
+        {
+          "date": "2026-12-15",
+          "reason": "current_new_york_date_provisional"
         }
       ],
       "layer": 5,
@@ -525,7 +538,12 @@
       "frequency": "daily_business_date",
       "known_by": "2026-12-15T05:17:27.758183Z",
       "label": "ETH 현물 ETF · 일별 순유입 (Farside)",
-      "latest_excluded_dates": [],
+      "latest_excluded_dates": [
+        {
+          "date": "2026-12-15",
+          "reason": "current_new_york_date_provisional"
+        }
+      ],
       "layer": 5,
       "method": "publisher_reported_net_flow",
       "notes": [
@@ -577,22 +595,22 @@
   "raw_captures": [
     {
       "asset": "BTC",
-      "raw_path": "raw/20261215T054427517297Z_2bff12565661/btc_flow_table.html",
-      "raw_sha256": "1a4b31fa2f09cc39000627dcfde6ccb4feb588f37d0526350b1a7de9c38463fb",
-      "retrieved_at": "2026-12-15T05:44:28.651265Z"
+      "raw_path": "raw/20261216T011859633510Z_97ef243fdbd6/btc_flow_table.html",
+      "raw_sha256": "af6463c103396fc1d94ea5d5ac334511e495e3dd6904c2e6bc1ec15d65170c36",
+      "retrieved_at": "2026-12-16T01:19:00.852261Z"
     },
     {
       "asset": "ETH",
-      "raw_path": "raw/20261215T054427517297Z_2bff12565661/eth_flow_table.html",
-      "raw_sha256": "4490d8a37aeae552400ade5b9577f6b07e6089925d4821bfd81cb647477a6850",
-      "retrieved_at": "2026-12-15T05:44:31.424956Z"
+      "raw_path": "raw/20261216T011859633510Z_97ef243fdbd6/eth_flow_table.html",
+      "raw_sha256": "554908b54b273053380f0928bbe00a40704b8cc025df0a690f2acc233046ef83",
+      "retrieved_at": "2026-12-16T01:19:01.635740Z"
     }
   ],
   "research_eligible": false,
   "retained_observations": [],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2026-12-15T05:44:27.517297Z",
+  "started_at": "2026-12-16T01:18:59.633510Z",
   "status": "partial",
   "success": 2,
   "total": 2
