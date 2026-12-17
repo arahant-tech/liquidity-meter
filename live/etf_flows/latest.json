@@ -1,13 +1,9 @@
 {
   "asset_status": [
     {
-      "age_calendar_days": 6,
       "asset": "BTC",
-      "business_date": "2026-12-11",
-      "changed": false,
-      "checked_at": "2026-12-17T09:59:34.049387Z",
-      "covered_funds": 12,
-      "error": null,
+      "checked_at": "2026-12-17T16:07:00.145570Z",
+      "error": "source_fund_universe_changed",
       "fingerprint": "ee6acf6ff125d8e3dd5e89ac035c3018cb3220319513c63102517c7e48fa7124",
       "last_good_observation": {
         "asset": "BTC",
@@ -156,15 +152,14 @@
         "value": -197.2
       },
       "series_id": "ETF_BTC_SPOT_NET_FLOW_FARSIDE",
-      "stale_after_days": 7,
-      "status": "partial"
+      "status": "error"
     },
     {
       "age_calendar_days": 1,
       "asset": "ETH",
       "business_date": "2026-12-16",
       "changed": false,
-      "checked_at": "2026-12-17T09:59:35.059689Z",
+      "checked_at": "2026-12-17T16:07:01.006089Z",
       "covered_funds": 11,
       "error": null,
       "fingerprint": "ba27531ff65fd627514b7f81b23d9798edfa7681e0b5e5ad130d8d8a6f1c8f2c",
@@ -244,7 +239,12 @@
         "frequency": "daily_business_date",
         "known_by": "2026-12-17T08:57:45.000809Z",
         "label": "ETH 현물 ETF · 일별 순유입 (Farside)",
-        "latest_excluded_dates": [],
+        "latest_excluded_dates": [
+          {
+            "date": "2026-12-17",
+            "reason": "current_new_york_date_provisional"
+          }
+        ],
         "layer": 5,
         "method": "publisher_reported_net_flow",
         "notes": [
@@ -310,9 +310,16 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20261217T095932711428Z_427d36aa1065",
-  "errors": [],
-  "fetched_at": "2026-12-17T09:59:35.071072Z",
+  "capture_id": "20261217T160658973964Z_d1c57ac49410",
+  "errors": [
+    {
+      "asset": "BTC",
+      "code": "source_fund_universe_changed",
+      "error": "source_fund_universe_changed",
+      "series_id": "ETF_BTC_SPOT_NET_FLOW_FARSIDE"
+    }
+  ],
+  "fetched_at": "2026-12-17T16:07:01.015123Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -323,6 +330,146 @@
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
   "observations": [
+    {
+      "asset": "ETH",
+      "component_sum": -12.0,
+      "components": [
+        {
+          "business_date": "2026-12-16",
+          "ticker": "ETHA",
+          "unit": "million USD",
+          "value": 0.0
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "ETHB",
+          "unit": "million USD",
+          "value": 0.0
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "FETH",
+          "unit": "million USD",
+          "value": 0.0
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "ETHW",
+          "unit": "million USD",
+          "value": 0.0
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "TETH",
+          "unit": "million USD",
+          "value": 0.0
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "ETHV",
+          "unit": "million USD",
+          "value": 0.0
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "QETH",
+          "unit": "million USD",
+          "value": 0.0
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "EZET",
+          "unit": "million USD",
+          "value": 0.0
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "MSSE",
+          "unit": "million USD",
+          "value": 0.0
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "ETHE",
+          "unit": "million USD",
+          "value": -10.8
+        },
+        {
+          "business_date": "2026-12-16",
+          "ticker": "ETH",
+          "unit": "million USD",
+          "value": -1.2
+        }
+      ],
+      "components_complete": true,
+      "covered_funds": 11,
+      "frequency": "daily_business_date",
+      "known_by": "2026-12-17T08:57:45.000809Z",
+      "label": "ETH 현물 ETF · 일별 순유입 (Farside)",
+      "latest_excluded_dates": [
+        {
+          "date": "2026-12-17",
+          "reason": "current_new_york_date_provisional"
+        }
+      ],
+      "layer": 5,
+      "method": "publisher_reported_net_flow",
+      "notes": [
+        "게시자 보고 순유입; 발행사 결제현금 독립 인증 아님",
+        "11개 공시 열이 완전한 동일 영업일; 당일 NY 날짜 제외",
+        "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음"
+      ],
+      "observation_date": "2026-12-16",
+      "original_release_at": null,
+      "period_end": "2026-12-16",
+      "period_start": "2026-12-16",
+      "provider": "etf_flows",
+      "published_total": -12.0,
+      "raw_path": "raw/20261217T085742782070Z_fe9754a4ffdb/eth_flow_table.html",
+      "raw_scope": "exact_flow_table_html_fragment_excluding_page_footer",
+      "raw_sha256": "10ec79ca97f9f09c3cd84128867d844964e748accf7adf6489a1a2a6c97c5387",
+      "release_timestamp_verified": false,
+      "research_eligible": false,
+      "retrieved_at": "2026-12-17T08:57:45.000809Z",
+      "role": "flow",
+      "rounding_difference": 0.0,
+      "rounding_tolerance": 0.6,
+      "series_id": "ETF_ETH_SPOT_NET_FLOW_FARSIDE",
+      "source_publisher": "Farside Investors",
+      "source_quality": "third_party_reported_underlying_cash_method_unverified",
+      "source_response_sha256": "56bd1e4cdb48cd76e68f0ef60ece1e4c697516010a29480b5394d26413fa00f2",
+      "source_universe": [
+        "ETHA",
+        "ETHB",
+        "FETH",
+        "ETHW",
+        "TETH",
+        "ETHV",
+        "QETH",
+        "EZET",
+        "MSSE",
+        "ETHE",
+        "ETH"
+      ],
+      "source_url": "https://farside.co.uk/eth/",
+      "status": "ok",
+      "track": "crypto",
+      "unit": "million USD",
+      "unit_evidence_heading": "Ethereum ETF Flow (US$m)",
+      "value": -12.0
+    }
+  ],
+  "provider": "etf_flows",
+  "raw_captures": [
+    {
+      "asset": "ETH",
+      "raw_path": "raw/20261217T160658973964Z_d1c57ac49410/eth_flow_table.html",
+      "raw_sha256": "73acc558e24bd8ae82fb487bfad66ad9c057657ff6439f591c6431224b17d155",
+      "retrieved_at": "2026-12-17T16:07:01.006089Z"
+    }
+  ],
+  "research_eligible": false,
+  "retained_observations": [
     {
       "asset": "BTC",
       "component_sum": -197.2,
@@ -468,152 +615,12 @@
       "unit": "million USD",
       "unit_evidence_heading": "Bitcoin ETF Flow (US$m)",
       "value": -197.2
-    },
-    {
-      "asset": "ETH",
-      "component_sum": -12.0,
-      "components": [
-        {
-          "business_date": "2026-12-16",
-          "ticker": "ETHA",
-          "unit": "million USD",
-          "value": 0.0
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "ETHB",
-          "unit": "million USD",
-          "value": 0.0
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "FETH",
-          "unit": "million USD",
-          "value": 0.0
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "ETHW",
-          "unit": "million USD",
-          "value": 0.0
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "TETH",
-          "unit": "million USD",
-          "value": 0.0
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "ETHV",
-          "unit": "million USD",
-          "value": 0.0
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "QETH",
-          "unit": "million USD",
-          "value": 0.0
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "EZET",
-          "unit": "million USD",
-          "value": 0.0
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "MSSE",
-          "unit": "million USD",
-          "value": 0.0
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "ETHE",
-          "unit": "million USD",
-          "value": -10.8
-        },
-        {
-          "business_date": "2026-12-16",
-          "ticker": "ETH",
-          "unit": "million USD",
-          "value": -1.2
-        }
-      ],
-      "components_complete": true,
-      "covered_funds": 11,
-      "frequency": "daily_business_date",
-      "known_by": "2026-12-17T08:57:45.000809Z",
-      "label": "ETH 현물 ETF · 일별 순유입 (Farside)",
-      "latest_excluded_dates": [],
-      "layer": 5,
-      "method": "publisher_reported_net_flow",
-      "notes": [
-        "게시자 보고 순유입; 발행사 결제현금 독립 인증 아님",
-        "11개 공시 열이 완전한 동일 영업일; 당일 NY 날짜 제외",
-        "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음"
-      ],
-      "observation_date": "2026-12-16",
-      "original_release_at": null,
-      "period_end": "2026-12-16",
-      "period_start": "2026-12-16",
-      "provider": "etf_flows",
-      "published_total": -12.0,
-      "raw_path": "raw/20261217T085742782070Z_fe9754a4ffdb/eth_flow_table.html",
-      "raw_scope": "exact_flow_table_html_fragment_excluding_page_footer",
-      "raw_sha256": "10ec79ca97f9f09c3cd84128867d844964e748accf7adf6489a1a2a6c97c5387",
-      "release_timestamp_verified": false,
-      "research_eligible": false,
-      "retrieved_at": "2026-12-17T08:57:45.000809Z",
-      "role": "flow",
-      "rounding_difference": 0.0,
-      "rounding_tolerance": 0.6,
-      "series_id": "ETF_ETH_SPOT_NET_FLOW_FARSIDE",
-      "source_publisher": "Farside Investors",
-      "source_quality": "third_party_reported_underlying_cash_method_unverified",
-      "source_response_sha256": "56bd1e4cdb48cd76e68f0ef60ece1e4c697516010a29480b5394d26413fa00f2",
-      "source_universe": [
-        "ETHA",
-        "ETHB",
-        "FETH",
-        "ETHW",
-        "TETH",
-        "ETHV",
-        "QETH",
-        "EZET",
-        "MSSE",
-        "ETHE",
-        "ETH"
-      ],
-      "source_url": "https://farside.co.uk/eth/",
-      "status": "ok",
-      "track": "crypto",
-      "unit": "million USD",
-      "unit_evidence_heading": "Ethereum ETF Flow (US$m)",
-      "value": -12.0
     }
   ],
-  "provider": "etf_flows",
-  "raw_captures": [
-    {
-      "asset": "BTC",
-      "raw_path": "raw/20261217T095932711428Z_427d36aa1065/btc_flow_table.html",
-      "raw_sha256": "5c6e322ad07f3b6e4767a87d604e275554e2627500a311d4c5652b0eb27b083a",
-      "retrieved_at": "2026-12-17T09:59:34.049387Z"
-    },
-    {
-      "asset": "ETH",
-      "raw_path": "raw/20261217T095932711428Z_427d36aa1065/eth_flow_table.html",
-      "raw_sha256": "10ec79ca97f9f09c3cd84128867d844964e748accf7adf6489a1a2a6c97c5387",
-      "retrieved_at": "2026-12-17T09:59:35.059689Z"
-    }
-  ],
-  "research_eligible": false,
-  "retained_observations": [],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2026-12-17T09:59:32.711428Z",
+  "started_at": "2026-12-17T16:06:58.973964Z",
   "status": "partial",
-  "success": 2,
+  "success": 1,
   "total": 2
 }
