@@ -1,14 +1,10 @@
 {
-  "asof": "2026-12-09",
-  "checked_at": "2026-12-17T21:19:39.446614Z",
-  "daily_complete": true,
-  "decision_date": "2026-12-11",
-  "generated_at": "2026-12-17T21:19:39.446614Z",
+  "asof": "2026-12-16",
+  "checked_at": "2026-12-17T23:58:40.929090Z",
+  "daily_complete": false,
+  "decision_date": "2026-12-18",
+  "generated_at": "2026-12-17T23:58:40.929090Z",
   "history": [
-    {
-      "d": "2025-12-17",
-      "n": 1
-    },
     {
       "d": "2025-12-24",
       "n": 4
@@ -212,12 +208,16 @@
     {
       "d": "2026-12-09",
       "n": 2
+    },
+    {
+      "d": "2026-12-16",
+      "n": 0
     }
   ],
   "inputs": {
     "BAA10Y": {
-      "last_date": "2026-12-15",
-      "retrieved_at": "2026-12-17T02:32:38.984085Z",
+      "last_date": "2026-12-16",
+      "retrieved_at": "2026-12-17T23:58:38.277447Z",
       "status": "ok"
     },
     "DFEDTARU": {
@@ -246,23 +246,23 @@
       "status": "ok"
     },
     "WALCL": {
-      "last_date": "2026-12-09",
-      "retrieved_at": "2026-12-11T03:36:07.290076Z",
+      "last_date": "2026-12-16",
+      "retrieved_at": "2026-12-17T23:57:12.060779Z",
       "status": "ok"
     },
     "WDTGAL": {
-      "last_date": "2026-12-09",
-      "retrieved_at": "2026-12-11T03:36:09.792389Z",
+      "last_date": "2026-12-16",
+      "retrieved_at": "2026-12-17T23:57:14.787144Z",
       "status": "ok"
     },
     "WLRRAOL": {
-      "last_date": "2026-12-09",
-      "retrieved_at": "2026-12-11T03:36:25.817870Z",
+      "last_date": "2026-12-16",
+      "retrieved_at": "2026-12-17T23:57:30.707280Z",
       "status": "ok"
     },
     "WRBWFRBL": {
-      "last_date": "2026-12-09",
-      "retrieved_at": "2026-12-11T03:36:15.003765Z",
+      "last_date": "2026-12-16",
+      "retrieved_at": "2026-12-17T23:57:20.084888Z",
       "status": "ok"
     }
   },
@@ -289,7 +289,7 @@
   "schema_version": 1,
   "score": {
     "of": 7,
-    "on": 2,
+    "on": 0,
     "voters": [
       "Q1",
       "Q2",
@@ -306,12 +306,12 @@
       "since": "2026-11-25"
     },
     "C2": {
-      "on": 0.2857,
-      "since": "2026-12-09"
+      "on": 0.0,
+      "since": "2026-12-16"
     },
     "C3": {
-      "on": true,
-      "since": "2026-09-09"
+      "on": false,
+      "since": "2026-12-16"
     },
     "F1": {
       "on": false,
@@ -338,12 +338,12 @@
       "since": "2024-02-07"
     },
     "Q1": {
-      "on": true,
-      "since": "2026-12-09"
+      "on": false,
+      "since": "2026-12-16"
     },
     "Q2": {
-      "on": true,
-      "since": "2026-12-09"
+      "on": false,
+      "since": "2026-12-16"
     },
     "Q3": {
       "on": true,
@@ -354,8 +354,8 @@
       "since": "2026-11-25"
     },
     "Q5": {
-      "on": true,
-      "since": "2026-12-09"
+      "on": false,
+      "since": "2026-12-16"
     },
     "Q6": {
       "on": false,
@@ -375,14 +375,14 @@
   "values": {
     "d_ffr": 0.5,
     "d_m2": 355.5,
-    "d_net": 0.346,
-    "d_real": 0.25,
-    "d_usd": 6.034,
-    "g": 0.095,
-    "g_accel": -0.236,
-    "g_ex_tga": -0.212,
-    "s": 0.037,
-    "v": 0.058
+    "d_net": 0.977,
+    "d_real": 0.2,
+    "d_usd": 4.869,
+    "g": -0.031,
+    "g_accel": -1.083,
+    "g_ex_tga": -1.028,
+    "s": 0.046,
+    "v": -0.077
   },
   "vintage": "current_as_of_retrieval"
 }
