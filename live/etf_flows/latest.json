@@ -2,7 +2,7 @@
   "asset_status": [
     {
       "asset": "BTC",
-      "checked_at": "2026-12-20T01:04:01.037561Z",
+      "checked_at": "2026-12-20T05:43:07.342711Z",
       "error": "source_fund_universe_changed",
       "fingerprint": "ee6acf6ff125d8e3dd5e89ac035c3018cb3220319513c63102517c7e48fa7124",
       "last_good_observation": {
@@ -155,11 +155,11 @@
       "status": "error"
     },
     {
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "asset": "ETH",
       "business_date": "2026-12-18",
       "changed": false,
-      "checked_at": "2026-12-20T01:04:03.341742Z",
+      "checked_at": "2026-12-20T05:43:09.010964Z",
       "covered_funds": 11,
       "error": null,
       "fingerprint": "27e8eb4653c90a568ddd4dcf24f5ae0a8ac10836f6ac88140071265547c042d6",
@@ -305,7 +305,7 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20261220T010359599472Z_138e9c254be0",
+  "capture_id": "20261220T054305872730Z_ca8f13087df8",
   "errors": [
     {
       "asset": "BTC",
@@ -314,7 +314,7 @@
       "series_id": "ETF_BTC_SPOT_NET_FLOW_FARSIDE"
     }
   ],
-  "fetched_at": "2026-12-20T01:04:03.358189Z",
+  "fetched_at": "2026-12-20T05:43:09.019960Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -453,9 +453,9 @@
   "raw_captures": [
     {
       "asset": "ETH",
-      "raw_path": "raw/20261220T010359599472Z_138e9c254be0/eth_flow_table.html",
+      "raw_path": "raw/20261220T054305872730Z_ca8f13087df8/eth_flow_table.html",
       "raw_sha256": "798f431a6c0f4bf9f7af25b126c988ef982832b93acabaf440f198248ec52203",
-      "retrieved_at": "2026-12-20T01:04:03.341742Z"
+      "retrieved_at": "2026-12-20T05:43:09.010964Z"
     }
   ],
   "research_eligible": false,
@@ -609,7 +609,7 @@
   ],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2026-12-20T01:03:59.599472Z",
+  "started_at": "2026-12-20T05:43:05.872730Z",
   "status": "partial",
   "success": 1,
   "total": 2
