@@ -2,7 +2,7 @@
   "asset_status": [
     {
       "asset": "BTC",
-      "checked_at": "2026-12-28T08:53:21.150841Z",
+      "checked_at": "2026-12-28T19:10:40.700878Z",
       "error": "source_fund_universe_changed",
       "fingerprint": "ee6acf6ff125d8e3dd5e89ac035c3018cb3220319513c63102517c7e48fa7124",
       "last_good_observation": {
@@ -159,7 +159,7 @@
       "asset": "ETH",
       "business_date": "2026-12-24",
       "changed": false,
-      "checked_at": "2026-12-28T08:53:22.491820Z",
+      "checked_at": "2026-12-28T19:10:43.563996Z",
       "covered_funds": 11,
       "error": null,
       "fingerprint": "10ada3de6fefebdc21df55dbaa712571b344b058186b4128c42af9937a56ebed",
@@ -239,7 +239,12 @@
         "frequency": "daily_business_date",
         "known_by": "2026-12-25T06:17:14.175437Z",
         "label": "ETH 현물 ETF · 일별 순유입 (Farside)",
-        "latest_excluded_dates": [],
+        "latest_excluded_dates": [
+          {
+            "date": "2026-12-28",
+            "reason": "current_new_york_date_provisional"
+          }
+        ],
         "layer": 5,
         "method": "publisher_reported_net_flow",
         "notes": [
@@ -305,7 +310,7 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20261228T085319855532Z_99c032809945",
+  "capture_id": "20261228T191038884053Z_b2590903868b",
   "errors": [
     {
       "asset": "BTC",
@@ -314,7 +319,7 @@
       "series_id": "ETF_BTC_SPOT_NET_FLOW_FARSIDE"
     }
   ],
-  "fetched_at": "2026-12-28T08:53:22.500481Z",
+  "fetched_at": "2026-12-28T19:10:43.583613Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -401,7 +406,12 @@
       "frequency": "daily_business_date",
       "known_by": "2026-12-25T06:17:14.175437Z",
       "label": "ETH 현물 ETF · 일별 순유입 (Farside)",
-      "latest_excluded_dates": [],
+      "latest_excluded_dates": [
+        {
+          "date": "2026-12-28",
+          "reason": "current_new_york_date_provisional"
+        }
+      ],
       "layer": 5,
       "method": "publisher_reported_net_flow",
       "notes": [
@@ -453,9 +463,9 @@
   "raw_captures": [
     {
       "asset": "ETH",
-      "raw_path": "raw/20261228T085319855532Z_99c032809945/eth_flow_table.html",
-      "raw_sha256": "07e0284f401014568ff69ab6bc6754bf255be54404ddf73a73d6586e7ccbfb3c",
-      "retrieved_at": "2026-12-28T08:53:22.491820Z"
+      "raw_path": "raw/20261228T191038884053Z_b2590903868b/eth_flow_table.html",
+      "raw_sha256": "cb38ce2ecf246005fa083eb5a32aa6481122a99993c8d5ff84ef608090b37e03",
+      "retrieved_at": "2026-12-28T19:10:43.563996Z"
     }
   ],
   "research_eligible": false,
@@ -609,7 +619,7 @@
   ],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2026-12-28T08:53:19.855532Z",
+  "started_at": "2026-12-28T19:10:38.884053Z",
   "status": "partial",
   "success": 1,
   "total": 2
