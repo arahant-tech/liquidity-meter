@@ -6,36 +6,37 @@
   "breaks": [
     "자료 개정·공표 지연·이력 부족이 남습니다. 국가 간 합산·빈도 늘리기·결측 보간을 하지 않습니다."
   ],
-  "errors": [],
-  "generated_at": "2027-01-01T00:46:40.504187Z",
-  "github_run_url": "https://github.com/arahant-tech/liquidity-meter/actions/runs/53064299741",
+  "errors": [
+    {
+      "code": "current_pboc_source_unavailable",
+      "series_id": "PBOC_TOTAL_ASSETS"
+    },
+    {
+      "code": "current_pboc_source_unavailable",
+      "series_id": "PBOC_DEPOSITS_OTHER_DEPOSITORY_CORPORATIONS"
+    },
+    {
+      "code": "current_pboc_source_unavailable",
+      "series_id": "PBOC_TSF_STOCK"
+    },
+    {
+      "code": "current_pboc_source_unavailable",
+      "series_id": "PBOC_TSF_FLOW"
+    }
+  ],
+  "generated_at": "2027-01-01T07:42:52.707940Z",
+  "github_run_url": "https://github.com/arahant-tech/liquidity-meter/actions/runs/53108336817",
   "research_eligible": false,
   "schema_version": 1,
   "series": [
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:35.408379Z",
+      "checked_at": "2027-01-01T07:42:48.899776Z",
       "frequency": "Weekly, Ending Wednesday",
       "history_basis": "current_vintage_3_years",
-      "known_by": "2026-12-31T23:55:49.183044Z",
+      "known_by": "2027-01-01T07:42:48.899776Z",
       "label": "Fed 지급준비금",
       "points": [
-        {
-          "date": "2023-12-06",
-          "value": 3513374.0
-        },
-        {
-          "date": "2023-12-13",
-          "value": 3540619.0
-        },
-        {
-          "date": "2023-12-20",
-          "value": 3536105.0
-        },
-        {
-          "date": "2023-12-27",
-          "value": 3446459.0
-        },
         {
           "date": "2024-01-03",
           "value": 3262895.0
@@ -666,8 +667,8 @@
         }
       ],
       "provider": "fred",
-      "raw_path": "raw/960b6efd868369f26c45c7a7cd9e9e96e751f528bc3834a4f74dbf7eed35c52c.json",
-      "raw_sha256": "960b6efd868369f26c45c7a7cd9e9e96e751f528bc3834a4f74dbf7eed35c52c",
+      "raw_path": "raw/412c3a6a8734a907854cb2c143d47fc852a7a4bdae3eacb34375ea57f7f07fe7.json",
+      "raw_sha256": "412c3a6a8734a907854cb2c143d47fc852a7a4bdae3eacb34375ea57f7f07fe7",
       "research_eligible": false,
       "series_id": "WRESBAL",
       "source_url": "https://fred.stlouisfed.org/series/WRESBAL",
@@ -677,28 +678,12 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:36.403088Z",
+      "checked_at": "2027-01-01T07:42:49.628701Z",
       "frequency": "Weekly, As of Wednesday",
       "history_basis": "current_vintage_3_years",
-      "known_by": "2026-12-31T23:55:49.965355Z",
+      "known_by": "2027-01-01T07:42:49.628701Z",
       "label": "Fed 총자산",
       "points": [
-        {
-          "date": "2023-12-06",
-          "value": 7737385.0
-        },
-        {
-          "date": "2023-12-13",
-          "value": 7739566.0
-        },
-        {
-          "date": "2023-12-20",
-          "value": 7724063.0
-        },
-        {
-          "date": "2023-12-27",
-          "value": 7712781.0
-        },
         {
           "date": "2024-01-03",
           "value": 7681024.0
@@ -1329,8 +1314,8 @@
         }
       ],
       "provider": "fred",
-      "raw_path": "raw/3553a0ae24ab2c92f08057a3ab7a68f9ddf3129fea9d82a82078f78b480d15ce.json",
-      "raw_sha256": "3553a0ae24ab2c92f08057a3ab7a68f9ddf3129fea9d82a82078f78b480d15ce",
+      "raw_path": "raw/0e3860f55a867e2392a04b3cf4c5d2d7ef372603fbbd03fd048b7afc9710c2d4.json",
+      "raw_sha256": "0e3860f55a867e2392a04b3cf4c5d2d7ef372603fbbd03fd048b7afc9710c2d4",
       "research_eligible": false,
       "series_id": "WALCL",
       "source_url": "https://fred.stlouisfed.org/series/WALCL",
@@ -1340,32 +1325,12 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:37.421804Z",
+      "checked_at": "2027-01-01T07:42:50.399224Z",
       "frequency": "Weekly",
       "history_basis": "current_vintage_3_years",
-      "known_by": "2026-12-29T18:20:14.951105Z",
+      "known_by": "2027-01-01T07:42:50.399224Z",
       "label": "ECB 총자산",
       "points": [
-        {
-          "date": "2023-12-01",
-          "value": 7002047.0
-        },
-        {
-          "date": "2023-12-08",
-          "value": 6993472.0
-        },
-        {
-          "date": "2023-12-15",
-          "value": 6987406.0
-        },
-        {
-          "date": "2023-12-22",
-          "value": 6899165.0
-        },
-        {
-          "date": "2023-12-29",
-          "value": 6935489.0
-        },
         {
           "date": "2024-01-05",
           "value": 6919847.0
@@ -1992,8 +1957,8 @@
         }
       ],
       "provider": "fred",
-      "raw_path": "raw/42bfda3af54864c2190a2cc4c8144900cc795681aa2470ce86c43c2700c9efa9.json",
-      "raw_sha256": "42bfda3af54864c2190a2cc4c8144900cc795681aa2470ce86c43c2700c9efa9",
+      "raw_path": "raw/dea7de67b8e1607cef1988150bcf7339e633640c96e0aa4f67092425e6ea3f2f.json",
+      "raw_sha256": "dea7de67b8e1607cef1988150bcf7339e633640c96e0aa4f67092425e6ea3f2f",
       "research_eligible": false,
       "series_id": "ECBASSETSW",
       "source_url": "https://fred.stlouisfed.org/series/ECBASSETSW",
@@ -2003,16 +1968,12 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:38.382355Z",
+      "checked_at": "2027-01-01T07:42:51.142011Z",
       "frequency": "Monthly, End of Period",
       "history_basis": "current_vintage_3_years",
-      "known_by": "2026-12-03T05:40:43.886932Z",
+      "known_by": "2027-01-01T07:42:51.142011Z",
       "label": "BOJ 총자산",
       "points": [
-        {
-          "date": "2023-12-01",
-          "value": 7499632.0
-        },
         {
           "date": "2024-01-01",
           "value": 7564336.0
@@ -2155,8 +2116,8 @@
         }
       ],
       "provider": "fred",
-      "raw_path": "raw/2c8181a4d4d19fff6c34817427e4b491be9b1df40b086c1930edce3fd64d9ca5.json",
-      "raw_sha256": "2c8181a4d4d19fff6c34817427e4b491be9b1df40b086c1930edce3fd64d9ca5",
+      "raw_path": "raw/347f9207497c14f542d7305760da16cd4293f55b26abd31f29c244de358655fb.json",
+      "raw_sha256": "347f9207497c14f542d7305760da16cd4293f55b26abd31f29c244de358655fb",
       "research_eligible": false,
       "series_id": "JPNASSETS",
       "source_url": "https://fred.stlouisfed.org/series/JPNASSETS",
@@ -2166,96 +2127,12 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:39.473300Z",
+      "checked_at": "2027-01-01T07:42:51.921223Z",
       "frequency": "Daily",
       "history_basis": "current_vintage_3_years",
-      "known_by": "2026-12-31T23:55:52.676121Z",
+      "known_by": "2027-01-01T07:42:51.921223Z",
       "label": "미국 익일물 역레포",
       "points": [
-        {
-          "date": "2023-12-01",
-          "value": 768.543
-        },
-        {
-          "date": "2023-12-04",
-          "value": 815.847
-        },
-        {
-          "date": "2023-12-05",
-          "value": 834.428
-        },
-        {
-          "date": "2023-12-06",
-          "value": 846.498
-        },
-        {
-          "date": "2023-12-07",
-          "value": 825.734
-        },
-        {
-          "date": "2023-12-08",
-          "value": 821.408
-        },
-        {
-          "date": "2023-12-11",
-          "value": 838.507
-        },
-        {
-          "date": "2023-12-12",
-          "value": 837.803
-        },
-        {
-          "date": "2023-12-13",
-          "value": 823.329
-        },
-        {
-          "date": "2023-12-14",
-          "value": 769.346
-        },
-        {
-          "date": "2023-12-15",
-          "value": 683.254
-        },
-        {
-          "date": "2023-12-18",
-          "value": 724.704
-        },
-        {
-          "date": "2023-12-19",
-          "value": 773.082
-        },
-        {
-          "date": "2023-12-20",
-          "value": 779.143
-        },
-        {
-          "date": "2023-12-21",
-          "value": 778.402
-        },
-        {
-          "date": "2023-12-22",
-          "value": 772.258
-        },
-        {
-          "date": "2023-12-25",
-          "value": null
-        },
-        {
-          "date": "2023-12-26",
-          "value": 793.937
-        },
-        {
-          "date": "2023-12-27",
-          "value": 818.869
-        },
-        {
-          "date": "2023-12-28",
-          "value": 829.573
-        },
-        {
-          "date": "2023-12-29",
-          "value": 1018.483
-        },
         {
           "date": "2024-01-01",
           "value": null
@@ -5394,8 +5271,8 @@
         }
       ],
       "provider": "fred",
-      "raw_path": "raw/20f882b0d86566a6b389c733a226cb6d894b797c37d59dff1ae29a7b30f1872d.json",
-      "raw_sha256": "20f882b0d86566a6b389c733a226cb6d894b797c37d59dff1ae29a7b30f1872d",
+      "raw_path": "raw/d99b4155e6c46cd81f0fd8d33f21471d55aceddc0552c37c658fba2925d4213e.json",
+      "raw_sha256": "d99b4155e6c46cd81f0fd8d33f21471d55aceddc0552c37c658fba2925d4213e",
       "research_eligible": false,
       "series_id": "RRPONTSYD",
       "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
@@ -5405,28 +5282,12 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:40.398109Z",
+      "checked_at": "2027-01-01T07:42:52.632333Z",
       "frequency": "Weekly, Ending Wednesday",
       "history_basis": "current_vintage_3_years",
-      "known_by": "2026-12-31T23:55:53.381296Z",
+      "known_by": "2027-01-01T07:42:52.632333Z",
       "label": "미 재무부 일반계정",
       "points": [
-        {
-          "date": "2023-12-06",
-          "value": 682509.0
-        },
-        {
-          "date": "2023-12-13",
-          "value": 658440.0
-        },
-        {
-          "date": "2023-12-20",
-          "value": 732196.0
-        },
-        {
-          "date": "2023-12-27",
-          "value": 731405.0
-        },
         {
           "date": "2024-01-03",
           "value": 758448.0
@@ -6057,8 +5918,8 @@
         }
       ],
       "provider": "fred",
-      "raw_path": "raw/b6a3bfe8526618af142b3805899123e792e40242683b1f135eeb3bcbc756b018.json",
-      "raw_sha256": "b6a3bfe8526618af142b3805899123e792e40242683b1f135eeb3bcbc756b018",
+      "raw_path": "raw/0b6b5e8c9807bf6da84ffb8479bf43e9820e7e8216629412f226b5a2e15e3df1.json",
+      "raw_sha256": "0b6b5e8c9807bf6da84ffb8479bf43e9820e7e8216629412f226b5a2e15e3df1",
       "research_eligible": false,
       "series_id": "WTREGEN",
       "source_url": "https://fred.stlouisfed.org/series/WTREGEN",
@@ -6068,7 +5929,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:40.416262Z",
+      "checked_at": "2027-01-01T07:42:52.633501Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-12-15T05:17:49.058845Z",
@@ -6126,13 +5987,13 @@
       "series_id": "PBOC_TOTAL_ASSETS",
       "source_retrieved_at": "2026-12-15T05:17:13.137259Z",
       "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418011877240.htm",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "100 million CNY"
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:40.432289Z",
+      "checked_at": "2027-01-01T07:42:52.633809Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-12-15T05:17:49.078939Z",
@@ -6190,13 +6051,13 @@
       "series_id": "PBOC_DEPOSITS_OTHER_DEPOSITORY_CORPORATIONS",
       "source_retrieved_at": "2026-12-15T05:17:13.137259Z",
       "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418011877240.htm",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "100 million CNY"
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:40.438049Z",
+      "checked_at": "2027-01-01T07:42:52.634110Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-12-15T05:17:49.085690Z",
@@ -6254,13 +6115,13 @@
       "series_id": "PBOC_TSF_STOCK",
       "source_retrieved_at": "2026-12-15T05:17:15.042686Z",
       "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418023110025.htm",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "trillion CNY"
     },
     {
       "chart_type": "bar",
-      "checked_at": "2027-01-01T00:46:40.444297Z",
+      "checked_at": "2027-01-01T07:42:52.634342Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-12-15T05:17:49.093360Z",
@@ -6318,16 +6179,16 @@
       "series_id": "PBOC_TSF_FLOW",
       "source_retrieved_at": "2026-12-15T05:17:15.857329Z",
       "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418022068355.htm",
-      "status": "ok",
+      "status": "retained",
       "track": "equity",
       "unit": "100 million CNY"
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:40.444652Z",
+      "checked_at": "2027-01-01T07:42:52.634539Z",
       "frequency": "Monthly",
       "history_basis": "current_vintage_available_monthly_history_max_36_observations",
-      "known_by": "2026-12-04T06:24:07.902964Z",
+      "known_by": "2027-01-01T07:42:32.406152Z",
       "label": "미국 ACM 10년 텀 프리미엄 · 월말",
       "measurement_kind": "publisher_estimated_term_premium",
       "native_period_basis": "monthly end-of-period observation, not monthly average",
@@ -6336,10 +6197,6 @@
         "원자료 수준 표시이며 측정모형 입력·백테스트에는 사용하지 않습니다."
       ],
       "points": [
-        {
-          "date": "2023-12-29",
-          "value": -0.347347183556916
-        },
         {
           "date": "2024-01-31",
           "value": -0.215927743976176
@@ -6487,7 +6344,7 @@
       "research_eligible": false,
       "series_id": "NYFED_ACM_TP10_MONTHLY",
       "source_page": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
-      "source_retrieved_at": "2026-12-04T06:24:07.902964Z",
+      "source_retrieved_at": "2027-01-01T07:42:32.406152Z",
       "source_universe": "US 10-year Treasury",
       "source_url": "https://www.newyorkfed.org/medialibrary/media/research/data_indicators/acmPlot_data.csv",
       "status": "ok",
@@ -6496,7 +6353,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T00:46:40.454458Z",
+      "checked_at": "2027-01-01T07:42:52.646721Z",
       "frequency": "Monthly",
       "history_basis": "current_vintage_available_monthly_history_max_36_observations",
       "known_by": "2026-12-11T03:35:44.937747Z",
@@ -6572,17 +6429,13 @@
     },
     {
       "chart_type": "bar",
-      "checked_at": "2027-01-01T00:46:40.468406Z",
+      "checked_at": "2027-01-01T07:42:52.663311Z",
       "frequency": "Monthly",
       "history_basis": "current_vintage_available_monthly_history_max_36_observations",
-      "known_by": "2026-12-16T01:19:14.652327Z",
+      "known_by": "2027-01-01T07:42:45.866844Z",
       "label": "TIC · 외국인의 미국 주식 순매수",
       "native_period_basis": "reported monthly transactions, calendar-month reference period",
       "points": [
-        {
-          "date": "2023-12-31",
-          "value": -3564.0
-        },
         {
           "date": "2024-01-31",
           "value": -120618.0
@@ -6726,7 +6579,7 @@
       "research_eligible": false,
       "series_id": "TIC_US_EQUITY_FOREIGN_NET_PURCHASES",
       "sign_convention": "positive_foreign_net_purchase",
-      "source_retrieved_at": "2026-12-16T01:19:14.652327Z",
+      "source_retrieved_at": "2027-01-01T07:42:45.866844Z",
       "source_series_id": "for_lt_eqty_net",
       "source_universe": "All foreign residents; US corporate equity; Grand Total code 99996",
       "source_url": "https://ticdata.treasury.gov/Publish/slt_table1.txt",

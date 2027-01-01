@@ -2,7 +2,7 @@
   "asset_status": [
     {
       "asset": "BTC",
-      "checked_at": "2027-01-01T00:46:15.205039Z",
+      "checked_at": "2027-01-01T07:42:30.487349Z",
       "error": "source_fund_universe_changed",
       "fingerprint": "ee6acf6ff125d8e3dd5e89ac035c3018cb3220319513c63102517c7e48fa7124",
       "last_good_observation": {
@@ -155,11 +155,11 @@
       "status": "error"
     },
     {
-      "age_calendar_days": 1,
+      "age_calendar_days": 2,
       "asset": "ETH",
       "business_date": "2026-12-30",
       "changed": false,
-      "checked_at": "2027-01-01T00:46:16.441377Z",
+      "checked_at": "2027-01-01T07:42:31.617622Z",
       "covered_funds": 11,
       "error": null,
       "fingerprint": "b543bc349810bc13d9c93e80a0f20fbb7f56744624ab8e849707260c205f933e",
@@ -242,7 +242,7 @@
         "latest_excluded_dates": [
           {
             "date": "2026-12-31",
-            "reason": "current_new_york_date_provisional"
+            "reason": "missing_or_nonnumeric_component"
           }
         ],
         "layer": 5,
@@ -250,7 +250,8 @@
         "notes": [
           "게시자 보고 순유입; 발행사 결제현금 독립 인증 아님",
           "11개 공시 열이 완전한 동일 영업일; 당일 NY 날짜 제외",
-          "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음"
+          "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음",
+          "더 최근의 2026-12-31 행 제외: missing_or_nonnumeric_component"
         ],
         "observation_date": "2026-12-30",
         "original_release_at": null,
@@ -285,7 +286,7 @@
           "ETH"
         ],
         "source_url": "https://farside.co.uk/eth/",
-        "status": "ok",
+        "status": "partial",
         "track": "crypto",
         "unit": "million USD",
         "unit_evidence_heading": "Ethereum ETF Flow (US$m)",
@@ -293,7 +294,7 @@
       },
       "series_id": "ETF_ETH_SPOT_NET_FLOW_FARSIDE",
       "stale_after_days": 7,
-      "status": "ok"
+      "status": "partial"
     }
   ],
   "assumptions": [
@@ -310,7 +311,7 @@
     "Only BTC and ETH US spot-product universes on the source tables are covered; equity ETF flows and other crypto products remain absent.",
     "Capture time is the earliest knowability certified by this collector; a business date is not an original publication timestamp."
   ],
-  "capture_id": "20270101T004613928789Z_a8e5b0af52ae",
+  "capture_id": "20270101T074229352320Z_f1c32fc7108b",
   "errors": [
     {
       "asset": "BTC",
@@ -319,7 +320,7 @@
       "series_id": "ETF_BTC_SPOT_NET_FLOW_FARSIDE"
     }
   ],
-  "fetched_at": "2027-01-01T00:46:16.450156Z",
+  "fetched_at": "2027-01-01T07:42:31.633889Z",
   "limitations": [
     "Underlying flow construction and revisions are not independently audited against each issuer's creations and redemptions.",
     "The current New York calendar date is deliberately excluded, even if all cells are filled; this introduces a conservative reporting delay.",
@@ -409,7 +410,7 @@
       "latest_excluded_dates": [
         {
           "date": "2026-12-31",
-          "reason": "current_new_york_date_provisional"
+          "reason": "missing_or_nonnumeric_component"
         }
       ],
       "layer": 5,
@@ -417,7 +418,8 @@
       "notes": [
         "게시자 보고 순유입; 발행사 결제현금 독립 인증 아님",
         "11개 공시 열이 완전한 동일 영업일; 당일 NY 날짜 제외",
-        "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음"
+        "음수는 순유출, 0은 명시적 영(零) 흐름; AUM 변화로 계산하지 않음",
+        "더 최근의 2026-12-31 행 제외: missing_or_nonnumeric_component"
       ],
       "observation_date": "2026-12-30",
       "original_release_at": null,
@@ -452,7 +454,7 @@
         "ETH"
       ],
       "source_url": "https://farside.co.uk/eth/",
-      "status": "ok",
+      "status": "partial",
       "track": "crypto",
       "unit": "million USD",
       "unit_evidence_heading": "Ethereum ETF Flow (US$m)",
@@ -463,9 +465,9 @@
   "raw_captures": [
     {
       "asset": "ETH",
-      "raw_path": "raw/20270101T004613928789Z_a8e5b0af52ae/eth_flow_table.html",
-      "raw_sha256": "e4f599945b4597726f7a1fba220757d4cfa8d486878b7fb632046cdc7a53b085",
-      "retrieved_at": "2027-01-01T00:46:16.441377Z"
+      "raw_path": "raw/20270101T074229352320Z_f1c32fc7108b/eth_flow_table.html",
+      "raw_sha256": "35109aad4678c785cf0ee1c29759cd58635918d927439fa5a875efdd1878db6f",
+      "retrieved_at": "2027-01-01T07:42:31.617622Z"
     }
   ],
   "research_eligible": false,
@@ -619,7 +621,7 @@
   ],
   "schema_version": 1,
   "stale": 0,
-  "started_at": "2027-01-01T00:46:13.928789Z",
+  "started_at": "2027-01-01T07:42:29.352320Z",
   "status": "partial",
   "success": 1,
   "total": 2
