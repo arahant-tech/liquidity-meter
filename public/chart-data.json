@@ -6,32 +6,15 @@
   "breaks": [
     "자료 개정·공표 지연·이력 부족이 남습니다. 국가 간 합산·빈도 늘리기·결측 보간을 하지 않습니다."
   ],
-  "errors": [
-    {
-      "code": "current_pboc_source_unavailable",
-      "series_id": "PBOC_TOTAL_ASSETS"
-    },
-    {
-      "code": "current_pboc_source_unavailable",
-      "series_id": "PBOC_DEPOSITS_OTHER_DEPOSITORY_CORPORATIONS"
-    },
-    {
-      "code": "current_pboc_source_unavailable",
-      "series_id": "PBOC_TSF_STOCK"
-    },
-    {
-      "code": "current_pboc_source_unavailable",
-      "series_id": "PBOC_TSF_FLOW"
-    }
-  ],
-  "generated_at": "2027-01-01T07:42:52.707940Z",
-  "github_run_url": "https://github.com/arahant-tech/liquidity-meter/actions/runs/53108336817",
+  "errors": [],
+  "generated_at": "2027-01-01T08:30:30.214126Z",
+  "github_run_url": "https://github.com/arahant-tech/liquidity-meter/actions/runs/53113253253",
   "research_eligible": false,
   "schema_version": 1,
   "series": [
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:48.899776Z",
+      "checked_at": "2027-01-01T08:30:24.629839Z",
       "frequency": "Weekly, Ending Wednesday",
       "history_basis": "current_vintage_3_years",
       "known_by": "2027-01-01T07:42:48.899776Z",
@@ -677,7 +660,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:49.628701Z",
+      "checked_at": "2027-01-01T08:30:25.803356Z",
       "frequency": "Weekly, As of Wednesday",
       "history_basis": "current_vintage_3_years",
       "known_by": "2027-01-01T07:42:49.628701Z",
@@ -1323,7 +1306,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:50.399224Z",
+      "checked_at": "2027-01-01T08:30:26.663329Z",
       "frequency": "Weekly",
       "history_basis": "current_vintage_3_years",
       "known_by": "2027-01-01T07:42:50.399224Z",
@@ -1965,7 +1948,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:51.142011Z",
+      "checked_at": "2027-01-01T08:30:27.507797Z",
       "frequency": "Monthly, End of Period",
       "history_basis": "current_vintage_3_years",
       "known_by": "2027-01-01T07:42:51.142011Z",
@@ -2123,7 +2106,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:51.921223Z",
+      "checked_at": "2027-01-01T08:30:29.073516Z",
       "frequency": "Daily",
       "history_basis": "current_vintage_3_years",
       "known_by": "2027-01-01T07:42:51.921223Z",
@@ -5277,7 +5260,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:52.632333Z",
+      "checked_at": "2027-01-01T08:30:30.058065Z",
       "frequency": "Weekly, Ending Wednesday",
       "history_basis": "current_vintage_3_years",
       "known_by": "2027-01-01T07:42:52.632333Z",
@@ -5923,7 +5906,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:52.633501Z",
+      "checked_at": "2027-01-01T08:30:30.086210Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-12-15T05:17:49.058845Z",
@@ -5980,13 +5963,13 @@
       "series_id": "PBOC_TOTAL_ASSETS",
       "source_retrieved_at": "2026-12-15T05:17:13.137259Z",
       "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418011877240.htm",
-      "status": "retained",
+      "status": "ok",
       "track": "equity",
       "unit": "100 million CNY"
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:52.633809Z",
+      "checked_at": "2027-01-01T08:30:30.112352Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-12-15T05:17:49.078939Z",
@@ -6043,13 +6026,13 @@
       "series_id": "PBOC_DEPOSITS_OTHER_DEPOSITORY_CORPORATIONS",
       "source_retrieved_at": "2026-12-15T05:17:13.137259Z",
       "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418011877240.htm",
-      "status": "retained",
+      "status": "ok",
       "track": "equity",
       "unit": "100 million CNY"
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:52.634110Z",
+      "checked_at": "2027-01-01T08:30:30.121261Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-12-15T05:17:49.085690Z",
@@ -6106,13 +6089,13 @@
       "series_id": "PBOC_TSF_STOCK",
       "source_retrieved_at": "2026-12-15T05:17:15.042686Z",
       "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418023110025.htm",
-      "status": "retained",
+      "status": "ok",
       "track": "equity",
       "unit": "trillion CNY"
     },
     {
       "chart_type": "bar",
-      "checked_at": "2027-01-01T07:42:52.634342Z",
+      "checked_at": "2027-01-01T08:30:30.131348Z",
       "frequency": "Monthly",
       "history_basis": "available_official_monthly_table",
       "known_by": "2026-12-15T05:17:49.093360Z",
@@ -6169,13 +6152,13 @@
       "series_id": "PBOC_TSF_FLOW",
       "source_retrieved_at": "2026-12-15T05:17:15.857329Z",
       "source_url": "https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/12/2026121418022068355.htm",
-      "status": "retained",
+      "status": "ok",
       "track": "equity",
       "unit": "100 million CNY"
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:52.634539Z",
+      "checked_at": "2027-01-01T08:30:30.131804Z",
       "frequency": "Monthly",
       "history_basis": "current_vintage_available_monthly_history_max_36_observations",
       "known_by": "2027-01-01T07:42:32.406152Z",
@@ -6342,7 +6325,7 @@
     },
     {
       "chart_type": "line",
-      "checked_at": "2027-01-01T07:42:52.646721Z",
+      "checked_at": "2027-01-01T08:30:30.147147Z",
       "frequency": "Monthly",
       "history_basis": "current_vintage_available_monthly_history_max_36_observations",
       "known_by": "2026-12-11T03:35:44.937747Z",
@@ -6417,7 +6400,7 @@
     },
     {
       "chart_type": "bar",
-      "checked_at": "2027-01-01T07:42:52.663311Z",
+      "checked_at": "2027-01-01T08:30:30.169073Z",
       "frequency": "Monthly",
       "history_basis": "current_vintage_available_monthly_history_max_36_observations",
       "known_by": "2027-01-01T07:42:45.866844Z",
